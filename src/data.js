@@ -1,6 +1,15 @@
+export const chapters = [
+  {id:'ch1',title:'Chương 1',parts:[{id:'ch1-main',title:'Nội dung chương 1',questionIds:[1,2,3]}]},
+  {id:'ch2',title:'Chương 2',parts:[
+    {id:'ch2-p1',title:'Phần 1',questionIds:[4,5]},
+    {id:'ch2-p2',title:'Phần 2',questionIds:[6,7,8]},
+    {id:'ch2-p3',title:'Phần 3',questionIds:[9,10]}
+  ]}
+];
+
 export const questions = [
   {
-    id: 1, marks: 6,
+    id: 1, chapterId:'ch1', partId:'ch1-main', includedQuestionIds:[2], marks: 6,
     title: 'Vấn đề cơ bản của triết học là gì? Phân tích nội dung vấn đề cơ bản của triết học?',
     short: 'Vấn đề cơ bản của triết học',
     structure: ['Khái niệm và hai mặt của vấn đề cơ bản','Vì sao đây là vấn đề cơ bản?','Giải quyết mặt thứ nhất: duy vật, duy tâm, nhị nguyên','Giải quyết mặt thứ hai: khả tri và bất khả tri'],
@@ -42,7 +51,7 @@ export const questions = [
     links:['Câu 2: cùng khái niệm và hai mặt; Câu 2 tập trung giải thích vì sao vấn đề này là cơ bản.','Câu 4: định nghĩa vật chất của Lenin làm rõ lập trường duy vật và khả năng nhận thức thế giới.']
   },
   {
-    id: 2, marks: 4,
+    id: 2, chapterId:'ch1', partId:'ch1-main', parentId:1, marks: 4,
     title: 'Tại sao mối quan hệ giữa tư duy và tồn tại hay giữa vật chất và ý thức là vấn đề cơ bản của triết học?',
     short: 'Vì sao là vấn đề cơ bản?',
     structure: ['Khái niệm và hai mặt vấn đề cơ bản (1,5đ)', 'Bốn lý do khẳng định tính cơ bản (2,5đ)'],
@@ -69,7 +78,7 @@ export const questions = [
     links:['Câu 1: phân tích hai mặt và cách giải quyết vấn đề cơ bản của triết học.','Câu 4: định nghĩa vật chất của Lênin khẳng định vật chất có trước và con người có khả năng nhận thức thế giới.']
   },
   {
-    id: 3, marks: 4,
+    id: 3, chapterId:'ch1', partId:'ch1-main', marks: 4,
     title: 'Phân tích sự đối lập giữa phương pháp biện chứng và phương pháp siêu hình.',
     short: 'Biện chứng vs. siêu hình',
     structure: ['Phương pháp biện chứng: lịch sử, bản chất, ý nghĩa', 'Phương pháp siêu hình: lịch sử, bản chất, ý nghĩa', 'Đối chiếu ba điểm cốt lõi'],
@@ -103,7 +112,7 @@ export const questions = [
     links:['Câu 1: phương pháp biện chứng và siêu hình là hai cách tiếp cận thế giới triết học.']
   },
   {
-    id: 4, marks: 6,
+    id: 4, chapterId:'ch2', partId:'ch2-p1', marks: 6,
     title: 'Phân tích định nghĩa vật chất của Lênin và rút ra ý nghĩa khoa học của định nghĩa.',
     short: 'Định nghĩa vật chất của Lênin',
     structure: ['Quan niệm trước Mác (0,5đ)','Hoàn cảnh ra đời (1,0đ)','Định nghĩa (1,0đ)','Phân tích 3 nội dung (2,5đ)','Ý nghĩa khoa học (1,0đ)'],
@@ -147,7 +156,7 @@ export const questions = [
   }
 ,
   {
-    id:5,marks:6,
+    id:5,chapterId:'ch2',partId:'ch2-p1',marks:6,
     title:'Phân tích quan điểm của chủ nghĩa duy vật biện chứng về nguồn gốc và bản chất của ý thức.',
     short:'Nguồn gốc và bản chất ý thức',
     structure:['Nguồn gốc tự nhiên: phản ánh và bộ não người (2,0đ)','Nguồn gốc xã hội: lao động và ngôn ngữ (2,0đ)','Bản chất ý thức: 3 nội dung (2,0đ)'],
@@ -192,7 +201,7 @@ export const questions = [
   }
   ,
   {
-    id:6,marks:6,
+    id:6,chapterId:'ch2',partId:'ch2-p2',marks:6,
     title:'Phân tích cơ sở lý luận của Nguyên tắc Toàn diện. Đảng Cộng sản Việt Nam đã vận dụng nguyên tắc này như thế nào trong thời kỳ đổi mới?',
     short:'Nguyên tắc Toàn diện',
     structure:['Yêu cầu của nguyên tắc toàn diện (1,5đ)','Cơ sở lý luận: nguyên lý mối liên hệ phổ biến','Khái niệm mối liên hệ (1,0đ)','Ba tính chất của mối liên hệ (2,5đ)','Đảng vận dụng trong đổi mới (1,0đ)'],
@@ -232,7 +241,7 @@ export const questions = [
     ],
     links:['Câu 3: phương pháp biện chứng xem xét sự vật trong mối liên hệ và vận động; Câu 6 vận dụng trực tiếp nguyên lý mối liên hệ phổ biến thành Nguyên tắc Toàn diện.','Câu 5: ý thức hình thành và phát triển trong quan hệ với bộ não, lao động, ngôn ngữ và đời sống xã hội.']
   },{
-    id:7,marks:6,title:'Phân tích quy luật chuyển hóa từ những thay đổi về lượng dẫn đến thay đổi về chất và ngược lại. Ý nghĩa phương pháp luận?',short:'Quy luật Lượng – Chất',
+    id:7,chapterId:'ch2',partId:'ch2-p2',includedQuestionIds:[8],marks:6,title:'Phân tích quy luật chuyển hóa từ những thay đổi về lượng dẫn đến thay đổi về chất và ngược lại. Ý nghĩa phương pháp luận?',short:'Quy luật Lượng – Chất',
     structure:['Vị trí, vai trò','Khái niệm Chất và thuộc tính (1đ)','Khái niệm Lượng và đặc điểm (1đ)','Độ – Điểm nút – Bước nhảy (1đ)','Quan hệ Chất – Lượng (2đ)','Ý nghĩa phương pháp luận (1đ)'],
     sections:[
       {title:'I. Vị trí và vai trò',points:['Là một trong ba quy luật cơ bản của phép biện chứng duy vật.','Chỉ ra phương thức, cách thức vận động và phát triển của sự vật, hiện tượng.'],keywords:['Một trong ba quy luật cơ bản','Phương thức, cách thức vận động và phát triển']},
@@ -259,7 +268,7 @@ export const questions = [
     links:['Câu 3: phương pháp biện chứng xem xét sự vật trong vận động và phát triển; Câu 7 giải thích phương thức phát triển qua tích lũy lượng và bước nhảy về chất.','Câu 6: nguyên tắc toàn diện và quy luật Lượng – Chất đều thuộc phép biện chứng duy vật.']
   },
   {
-    id:8,marks:4,title:'Có thể đồng nhất chất của sự vật với thuộc tính của sự vật được không? Tại sao?',short:'Chất và thuộc tính',
+    id:8,chapterId:'ch2',partId:'ch2-p2',parentId:7,marks:4,title:'Có thể đồng nhất chất của sự vật với thuộc tính của sự vật được không? Tại sao?',short:'Chất và thuộc tính',
     structure:['Khái niệm Chất và Thuộc tính (1đ)','Vì sao không thể đồng nhất? (3đ)','Ví dụ minh họa'],
     sections:[
       {title:'I. Khái niệm Chất và Thuộc tính',marks:'1,0 điểm',points:[
@@ -290,7 +299,7 @@ export const questions = [
     links:['Câu 7: cùng làm rõ khái niệm Chất; Câu 8 tập trung phân biệt Chất với Thuộc tính và vai trò của cấu trúc, còn Câu 7 đặt Chất trong quy luật chuyển hóa Lượng – Chất.']
   },
   {
-    id:9,marks:6,title:'Lênin viết: “Từ trực quan sinh động đến tư duy trừu tượng và từ tư duy trừu tượng đến thực tiễn...” Hãy phân tích luận điểm trên và rút ra ý nghĩa.',short:'Con đường biện chứng của nhận thức',
+    id:9,chapterId:'ch2',partId:'ch2-p3',includedQuestionIds:[10],marks:6,title:'Lênin viết: “Từ trực quan sinh động đến tư duy trừu tượng và từ tư duy trừu tượng đến thực tiễn...” Hãy phân tích luận điểm trên và rút ra ý nghĩa.',short:'Con đường biện chứng của nhận thức',
     structure:['Nhận thức cảm tính – Trực quan sinh động (2đ)','Nhận thức lý tính – Tư duy trừu tượng (2đ)','Quan hệ giữa hai giai đoạn (0,5đ)','Nhận thức quay trở về thực tiễn (1đ)','Ý nghĩa phương pháp luận (0,5đ)'],
     sections:[
       {title:'I. Nhận thức cảm tính – Trực quan sinh động',marks:'2,0 điểm',points:[
@@ -341,7 +350,7 @@ export const questions = [
     ],
     links:['Câu 6: nguyên tắc toàn diện yêu cầu nhận thức sự vật trong các mối liên hệ; Câu 9 trình bày các giai đoạn và con đường biện chứng của quá trình nhận thức.']
   },  {
-    id:10,marks:4,
+    id:10,chapterId:'ch2',partId:'ch2-p3',parentId:9,marks:4,
     title:'Trình bày mối quan hệ giữa nhận thức cảm tính và nhận thức lý tính trong nhận thức luận duy vật biện chứng? Cho ví dụ.',
     short:'Quan hệ cảm tính và lý tính',
     structure:['Nhận thức cảm tính: khái niệm và đặc điểm (1,0đ)','Nhận thức lý tính: khái niệm và đặc điểm (1,0đ)','Mối quan hệ biện chứng (1,5đ)','Ví dụ đơn giản (0,5đ)'],
