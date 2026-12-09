@@ -257,8 +257,7 @@ export const questions = [
       ['Ý nghĩa phương pháp luận của quy luật?','Tích lũy lượng; tránh nôn nóng/tả khuynh và bảo thủ/hữu khuynh; chọn hình thức bước nhảy phù hợp điều kiện cụ thể.']
     ],
     links:['Câu 3: phương pháp biện chứng xem xét sự vật trong vận động và phát triển; Câu 7 giải thích phương thức phát triển qua tích lũy lượng và bước nhảy về chất.','Câu 6: nguyên tắc toàn diện và quy luật Lượng – Chất đều thuộc phép biện chứng duy vật.']
-  }
-
+  },
   {
     id:8,marks:4,title:'Có thể đồng nhất chất của sự vật với thuộc tính của sự vật được không? Tại sao?',short:'Chất và thuộc tính',
     structure:['Khái niệm Chất và Thuộc tính (1đ)','Vì sao không thể đồng nhất? (3đ)','Ví dụ minh họa'],
