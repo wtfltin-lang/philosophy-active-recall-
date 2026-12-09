@@ -145,4 +145,49 @@ export const questions = [
     ],
     links:['Câu 1: định nghĩa khẳng định vật chất có trước, quyết định ý thức và nêu vấn đề khả năng nhận thức.','Câu 2: củng cố hai mặt bản thể luận và nhận thức luận của vấn đề cơ bản triết học.']
   }
+,
+  {
+    id:5,marks:6,
+    title:'Phân tích quan điểm của chủ nghĩa duy vật biện chứng về nguồn gốc và bản chất của ý thức.',
+    short:'Nguồn gốc và bản chất ý thức',
+    structure:['Nguồn gốc tự nhiên: phản ánh và bộ não người (2,0đ)','Nguồn gốc xã hội: lao động và ngôn ngữ (2,0đ)','Bản chất ý thức: 3 nội dung (2,0đ)'],
+    sections:[
+      {title:'I. Nguồn gốc tự nhiên',marks:'2,0 điểm',points:[
+        'Phản ánh: thuộc tính phổ biến của mọi dạng vật chất; sự tái tạo đặc điểm của hệ thống vật chất này ở hệ thống vật chất khác trong quá trình tác động qua lại. Trình độ phản ánh phát triển từ thấp đến cao cùng lịch sử tiến hóa của thế giới vật chất.',
+        'Phản ánh vật lý – hóa học: ở giới vô sinh, kết cấu đơn giản; thụ động, chưa định hướng hay lựa chọn.',
+        'Phản ánh sinh học: ở giới sống; có định hướng và lựa chọn, giúp thích nghi môi trường. Ba cấp độ: tính kích thích (thực vật) → tính phản xạ (động vật có hệ thần kinh) → tâm lý động vật (động vật cấp cao có bộ não).',
+        'Phản ánh ý thức: hình thức cao nhất, chỉ có ở con người; do dạng vật chất sống có tổ chức cao nhất là bộ não người thực hiện.',
+        'Bộ não người: cấu trúc phát triển, tinh vi, phức tạp; khoảng 14–15 tỷ tế bào thần kinh theo tài liệu học. Là cơ quan phản ánh, khí quan vật chất của ý thức. Hoạt động ý thức diễn ra trên cơ sở quá trình sinh lý – thần kinh khi bộ não tiếp nhận tác động từ thế giới khách quan.',
+        'Kết luận: con người với bộ não có năng lực phản ánh và thế giới khách quan tác động lên bộ não là điều kiện cần / nguồn gốc tự nhiên của ý thức.'
+      ],keywords:['Phản ánh: thuộc tính phổ biến của vật chất','Tái tạo đặc điểm qua tác động qua lại','Vật lý – hóa học: vô sinh, thụ động','Sinh học: kích thích → phản xạ → tâm lý động vật','Ý thức: cao nhất, chỉ ở người','Bộ não: khí quan vật chất của ý thức','Thế giới khách quan tác động vào bộ não']},
+      {title:'II. Nguồn gốc xã hội',marks:'2,0 điểm',points:[
+        'Lao động: con người sử dụng công cụ tác động vào tự nhiên, cải biến vật chất để tạo của cải đáp ứng nhu cầu sinh tồn.',
+        'Lao động và thực tiễn: giải phóng con người khỏi thế giới động vật; thúc đẩy bộ não, giác quan phát triển, hoàn thiện; nâng cao năng lực phản ánh.',
+        'Qua lao động, con người làm thế giới khách quan bộc lộ thuộc tính, kết cấu, quy luật vận động để nhận thức sâu sắc hơn; đồng thời sáng tạo “giới tự nhiên thứ hai”.',
+        'Ngôn ngữ hình thành từ nhu cầu giao tiếp, trao đổi kinh nghiệm trong lao động xã hội; gồm tiếng nói và chữ viết.',
+        'Ngôn ngữ: hệ thống tín hiệu vật chất mang nội dung ý thức; là “vỏ vật chất của tư duy”, phương thức tồn tại của ý thức với tư cách sản phẩm xã hội – lịch sử.',
+        'Ngôn ngữ giúp khái quát hóa, trừu tượng hóa tri thức; giao tiếp, trao đổi tư tưởng; lưu giữ và kế thừa kinh nghiệm qua các thế hệ. Thiếu ngôn ngữ, ý thức không thể hình thành và phát triển.',
+        'Kết luận: lao động và ngôn ngữ là hai sức kích thích chủ yếu, nguồn gốc trực tiếp quyết định sự ra đời và phát triển của ý thức; ý thức là sản phẩm xã hội, hiện tượng xã hội đặc trưng của loài người.'
+      ],keywords:['Lao động: công cụ + tác động tự nhiên + tạo của cải','Phát triển bộ não, giác quan, năng lực phản ánh','Bộc lộ thuộc tính, kết cấu, quy luật','Sáng tạo giới tự nhiên thứ hai','Ngôn ngữ: nhu cầu giao tiếp, trao đổi kinh nghiệm','Vỏ vật chất của tư duy','Khái quát hóa, trừu tượng hóa','Lưu giữ, kế thừa kinh nghiệm','Lao động + ngôn ngữ: nguồn gốc trực tiếp']},
+      {title:'III. Bản chất của ý thức',marks:'2,0 điểm',points:[
+        'Ý 1, ý thức là sự phản ánh tích cực, năng động, sáng tạo thế giới khách quan. Sáng tạo là thuộc tính bản chất nhất: ý thức không sao chép thụ động, nguyên xi; nó chọn lọc, định hướng, phân tích, tổng hợp, tạo tri thức mới, tưởng tượng, dự báo, đặt mục tiêu và chỉ đạo hoạt động thực tiễn cải tạo thế giới.',
+        'Ý 2, ý thức là hình ảnh chủ quan của thế giới khách quan. Nội dung do thế giới khách quan quy định và cung cấp, nhưng hình thức phản ánh mang tính chủ quan. Đó là hình ảnh tinh thần / bản sao đã được cải biến trong đầu óc, không phải bản thân sự vật vật chất.',
+        'Ý 3, ý thức là hiện tượng xã hội, mang bản chất xã hội. Ý thức ra đời, tồn tại, phát triển gắn với thực tiễn và hoạt động xã hội, chịu quy luật xã hội chi phối. Cá nhân sống ngoài quan hệ xã hội và thực tiễn không thể có ý thức; sáng tạo cá nhân kế thừa tri thức, văn hóa xã hội – lịch sử.'
+      ],keywords:['1. Phản ánh tích cực, năng động, sáng tạo','Chọn lọc – phân tích – tổng hợp – dự báo – định hướng thực tiễn','2. Hình ảnh chủ quan của thế giới khách quan','Nội dung khách quan – hình thức chủ quan','3. Hiện tượng xã hội, bản chất xã hội','Gắn với thực tiễn, quan hệ xã hội, tri thức lịch sử']}
+    ],
+    recall:[
+      ['Nguồn gốc của ý thức gồm hai nguồn gốc nào?','Nguồn gốc tự nhiên và nguồn gốc xã hội.'],
+      ['Phản ánh là gì?','Thuộc tính phổ biến của vật chất; sự tái tạo đặc điểm của hệ thống vật chất này ở hệ thống khác trong quá trình tác động qua lại.'],
+      ['Ba hình thức phản ánh cơ bản?','Vật lý – hóa học (vô sinh, thụ động); sinh học (kích thích → phản xạ → tâm lý động vật); phản ánh ý thức (cao nhất, chỉ ở con người).'],
+      ['Vai trò của bộ não người đối với ý thức?','Bộ não là cơ quan phản ánh, khí quan vật chất của ý thức; hoạt động ý thức dựa trên các quá trình sinh lý – thần kinh khi tiếp nhận thế giới khách quan.'],
+      ['Kết luận về nguồn gốc tự nhiên của ý thức?','Con người với bộ não có năng lực phản ánh và thế giới khách quan tác động lên bộ não là điều kiện cần / nguồn gốc tự nhiên.'],
+      ['Lao động đóng vai trò gì trong sự hình thành ý thức?','Giải phóng con người khỏi thế giới động vật; phát triển bộ não, giác quan, năng lực phản ánh; làm thế giới bộc lộ thuộc tính, kết cấu, quy luật; tạo “giới tự nhiên thứ hai”.'],
+      ['Ngôn ngữ có vai trò gì đối với ý thức?','Là hệ thống tín hiệu vật chất, “vỏ vật chất của tư duy”; giúp khái quát, trừu tượng hóa, giao tiếp, trao đổi, lưu giữ và kế thừa kinh nghiệm.'],
+      ['Kết luận về nguồn gốc xã hội của ý thức?','Lao động và ngôn ngữ là hai sức kích thích chủ yếu, nguồn gốc trực tiếp quyết định; ý thức là sản phẩm xã hội.'],
+      ['Ba nội dung bản chất của ý thức?','Phản ánh tích cực, năng động, sáng tạo; là hình ảnh chủ quan của thế giới khách quan; là hiện tượng xã hội mang bản chất xã hội.'],
+      ['Vì sao ý thức là hình ảnh chủ quan của thế giới khách quan?','Nội dung do thế giới khách quan quy định, nhưng hình thức phản ánh mang tính chủ quan; hình ảnh tinh thần được cải biến trong đầu óc, không phải bản thân sự vật.'],
+      ['Điểm cốt lõi nhất trong bản chất ý thức là gì?','Tính tích cực, năng động, sáng tạo: chọn lọc, phân tích, tổng hợp, tạo tri thức, tưởng tượng, dự báo, đặt mục tiêu và chỉ đạo thực tiễn.']
+    ],
+    links:['Câu 1: nối tiếp quan hệ vật chất – ý thức; Câu 5 tập trung giải thích nguồn gốc và bản chất của ý thức.','Câu 4: định nghĩa vật chất của Lênin khẳng định ý thức phản ánh thực tại khách quan, không tồn tại độc lập với vật chất.']
+  }
 ];
