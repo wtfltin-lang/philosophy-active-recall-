@@ -190,4 +190,47 @@ export const questions = [
     ],
     links:['Câu 1: nối tiếp quan hệ vật chất – ý thức; Câu 5 tập trung giải thích nguồn gốc và bản chất của ý thức.','Câu 4: định nghĩa vật chất của Lênin khẳng định ý thức phản ánh thực tại khách quan, không tồn tại độc lập với vật chất.']
   }
+  ,
+  {
+    id:6,marks:6,
+    title:'Phân tích cơ sở lý luận của Nguyên tắc Toàn diện. Đảng Cộng sản Việt Nam đã vận dụng nguyên tắc này như thế nào trong thời kỳ đổi mới?',
+    short:'Nguyên tắc Toàn diện',
+    structure:['Yêu cầu của nguyên tắc toàn diện (1,5đ)','Cơ sở lý luận: nguyên lý mối liên hệ phổ biến','Khái niệm mối liên hệ (1,0đ)','Ba tính chất của mối liên hệ (2,5đ)','Đảng vận dụng trong đổi mới (1,0đ)'],
+    sections:[
+      {title:'I. Yêu cầu của Nguyên tắc Toàn diện',marks:'1,5 điểm',points:[
+        'Xem xét sự vật trong mối liên hệ biện chứng, tác động qua lại giữa các mặt, bộ phận, yếu tố bên trong và giữa sự vật đó với các sự vật khác.',
+        'Phân loại từng mối liên hệ; xác định mối liên hệ tất yếu, cơ bản nhất để nhận thức sự vật trong sự thống nhất hữu cơ.',
+        'Tránh ba sai lầm: phiến diện (chỉ nhìn một mặt); ngụy biện (đánh tráo mối liên hệ không cơ bản thành cơ bản); chiết trung (lắp ghép vô nguyên tắc các mối liên hệ trái ngược).'
+      ],keywords:['Bên trong: mặt – bộ phận – yếu tố','Bên ngoài: sự vật với sự vật','Phân loại mối liên hệ','Chọn tất yếu, cơ bản nhất','Tránh: phiến diện – ngụy biện – chiết trung']},
+      {title:'II. Cơ sở lý luận: Nguyên lý về mối liên hệ phổ biến',points:['Cơ sở lý luận của Nguyên tắc Toàn diện là nguyên lý về mối liên hệ phổ biến trong phép biện chứng duy vật.'],keywords:['Nguyên lý về mối liên hệ phổ biến']},
+      {title:'III. Khái niệm mối liên hệ',marks:'1,0 điểm',points:[
+        'Mối liên hệ là phạm trù triết học chỉ sự ràng buộc, quy định và ảnh hưởng lẫn nhau giữa các yếu tố, bộ phận trong một đối tượng hoặc giữa các đối tượng.',
+        'Sự thay đổi của một yếu tố hoặc đối tượng có thể làm đối tượng hoặc yếu tố liên quan thay đổi.',
+        'Kết luận: sự vật không tồn tại biệt lập, cô lập mà nằm trong một chỉnh thể thống nhất và có thể chuyển hóa lẫn nhau.'
+      ],keywords:['Ràng buộc – quy định – ảnh hưởng lẫn nhau','Thay đổi cái này có thể tác động cái kia','Không biệt lập: chỉnh thể thống nhất']},
+      {title:'IV. Ba tính chất của mối liên hệ',marks:'2,5 điểm',points:[
+        '1. Tính khách quan: mối liên hệ vốn có của bản thân sự vật, tồn tại độc lập với ý thức con người. Con người nhận thức và vận dụng, không thể tùy ý tạo ra hay xóa bỏ.',
+        '2. Tính phổ biến: mối liên hệ tồn tại trong mọi sự vật, hiện tượng và trong cả tự nhiên, xã hội, tư duy; đồng thời có giữa các mặt, yếu tố, quá trình bên trong mỗi sự vật.',
+        '3. Tính đa dạng, phong phú: sự vật khác nhau có mối liên hệ và vai trò khác nhau; vai trò, tính chất thay đổi theo không gian, thời gian, hoàn cảnh lịch sử. Biểu hiện: bên trong/bên ngoài; trực tiếp/gián tiếp; tất nhiên/ngẫu nhiên; cơ bản/không cơ bản; chủ yếu/thứ yếu.'
+      ],keywords:['Khách quan: vốn có – độc lập ý thức','Phổ biến: mọi sự vật – tự nhiên – xã hội – tư duy','Đa dạng: khác nhau về loại và vai trò','Hoàn cảnh: không gian – thời gian – lịch sử','Dạng: trong/ngoài; trực tiếp/gián tiếp; tất nhiên/ngẫu nhiên; cơ bản/không cơ bản; chủ yếu/thứ yếu']},
+      {title:'V. Đảng Cộng sản Việt Nam vận dụng trong thời kỳ đổi mới',marks:'1,0 điểm',points:[
+        'Đổi mới toàn diện các mặt đời sống xã hội: kinh tế, chính trị, văn hóa, xã hội...; chủ động hội nhập kinh tế quốc tế theo lộ trình phù hợp điều kiện lịch sử cụ thể, với phương châm “hội nhập mà không hòa tan”.',
+        'Trong từng giai đoạn, xác định khâu then chốt và tập trung nguồn lực giải quyết, tạo tiền đề thúc đẩy các khâu khác phát triển. Ví dụ: đổi mới kinh tế là trung tâm, xây dựng Đảng là then chốt.'
+      ],keywords:['Đổi mới toàn diện: kinh tế – chính trị – văn hóa – xã hội','Hội nhập chủ động, theo lộ trình phù hợp','Hội nhập mà không hòa tan','Xác định khâu then chốt – tập trung nguồn lực – thúc đẩy khâu khác']}
+    ],
+    recall:[
+      ['Cơ sở lý luận của Nguyên tắc Toàn diện là gì?','Nguyên lý về mối liên hệ phổ biến trong phép biện chứng duy vật.'],
+      ['Nguyên tắc Toàn diện yêu cầu xem xét sự vật như thế nào?','Trong quan hệ bên trong giữa các mặt, bộ phận, yếu tố; và quan hệ bên ngoài với các sự vật khác.'],
+      ['Sau khi xem xét các mối liên hệ, cần làm gì?','Phân loại chúng và xác định mối liên hệ tất yếu, cơ bản nhất.'],
+      ['Ba sai lầm cần tránh khi vận dụng nguyên tắc toàn diện?','Phiến diện: chỉ nhìn một mặt. Ngụy biện: đánh tráo mối liên hệ không cơ bản thành cơ bản. Chiết trung: lắp ghép vô nguyên tắc các mối liên hệ trái ngược.'],
+      ['Mối liên hệ là gì?','Sự ràng buộc, quy định và ảnh hưởng lẫn nhau giữa các yếu tố trong một đối tượng hoặc giữa các đối tượng.'],
+      ['Ba tính chất của mối liên hệ phổ biến?','Khách quan – phổ biến – đa dạng, phong phú.'],
+      ['Tính khách quan nghĩa là gì?','Mối liên hệ vốn có của sự vật, tồn tại độc lập với ý thức; con người chỉ nhận thức và vận dụng, không tùy ý tạo ra hay xóa bỏ.'],
+      ['Tính phổ biến thể hiện ở đâu?','Trong mọi sự vật, hiện tượng; trong tự nhiên, xã hội, tư duy; và giữa các mặt, yếu tố bên trong sự vật.'],
+      ['Tính đa dạng, phong phú thể hiện thế nào?','Các sự vật có mối liên hệ và vai trò khác nhau; thay đổi theo không gian, thời gian, hoàn cảnh lịch sử; có nhiều dạng như trong/ngoài, trực tiếp/gián tiếp, cơ bản/không cơ bản.'],
+      ['Đảng vận dụng nguyên tắc toàn diện trong đổi mới như thế nào?','Đổi mới toàn diện các mặt; chủ động hội nhập theo lộ trình phù hợp, hội nhập mà không hòa tan; đồng thời xác định khâu then chốt và tập trung nguồn lực để thúc đẩy các khâu khác.']
+    ],
+    links:['Câu 3: phương pháp biện chứng xem xét sự vật trong mối liên hệ và vận động; Câu 6 vận dụng trực tiếp nguyên lý mối liên hệ phổ biến thành Nguyên tắc Toàn diện.','Câu 5: ý thức hình thành và phát triển trong quan hệ với bộ não, lao động, ngôn ngữ và đời sống xã hội.']
+  }
+
 ];
