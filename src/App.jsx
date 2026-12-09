@@ -12,6 +12,7 @@ const modes = [
 
 const distinctions = [
   {qid:1,title:'Chủ nghĩa duy vật và chủ nghĩa duy tâm',left:'CHỦ NGHĨA DUY VẬT',right:'CHỦ NGHĨA DUY TÂM',a:'Vật chất / tự nhiên có trước, ý thức có sau và do vật chất quyết định.',b:'Ý thức / tinh thần có trước, quyết định vật chất.',cue:'Câu hỏi chốt: cái nào có trước và quyết định cái nào?'},
+  {qid:2,title:'Bản thể luận và nhận thức luận',left:'BẢN THỂ LUẬN',right:'NHẬN THỨC LUẬN',a:'Hỏi vật chất hay ý thức có trước và cái nào quyết định cái nào.',b:'Hỏi con người có khả năng nhận thức thế giới và bản chất thế giới hay không.',cue:'Bản thể luận = cái gì có trước; nhận thức luận = có thể biết không?'},
   {qid:1,title:'Duy tâm chủ quan và duy tâm khách quan',left:'DUY TÂM CHỦ QUAN',right:'DUY TÂM KHÁCH QUAN',a:'Đề cao ý thức, cảm giác của cá nhân.',b:'Đề cao tinh thần khách quan / ý niệm tuyệt đối, tồn tại độc lập với cá nhân.',cue:'Chủ quan = cá nhân; khách quan = tinh thần tuyệt đối.'},
   {qid:1,title:'Thuyết khả tri và bất khả tri',left:'KHẢ TRI',right:'BẤT KHẢ TRI',a:'Con người có khả năng nhận thức thế giới và bản chất của nó.',b:'Con người không thể nhận thức bản chất đích thực của thế giới.',cue:'Nhớ được hay không thể biết được bản chất?'},
   {qid:3,title:'Phương pháp biện chứng và siêu hình',left:'BIỆN CHỨNG',right:'SIÊU HÌNH',a:'Xem xét sự vật trong mối liên hệ, vận động, phát triển; nguồn gốc từ mâu thuẫn bên trong.',b:'Xem xét sự vật cô lập, tĩnh tại; nguồn gốc thay đổi từ bên ngoài.',cue:'3 cặp: liên hệ / cô lập · phát triển / tĩnh tại · bên trong / bên ngoài.'},
@@ -65,8 +66,9 @@ function App(){
   }));
   const cards=mode==='structure'?structureCards:mode==='keyword'?keywordCards:mode==='concept'?activeConcepts:mode==='review'?reviewCards:recallCards;
   const activeCard=mode==='random'?(randomCard||recallCards[0]):cards.length?cards[index%cards.length]:null;
-  const remembered=Object.values(statuses).filter(v=>v==='remembered').length;
-  const reviewCount=Object.values(statuses).filter(v=>v==='review'||v==='learning').length;
+  const allRecallCards=questions.flatMap(item=>item.recall.map((_,i)=>({id:item.id+'-recall-'+i})));
+  const remembered=allRecallCards.filter(c=>statuses[c.id]==='remembered').length;
+  const reviewCount=allRecallCards.filter(c=>statuses[c.id]==='review'||statuses[c.id]==='learning').length;
   const questionCount=questions.length;
   const questionProgress=questions.map(item=>{
     const total=item.recall.length;
