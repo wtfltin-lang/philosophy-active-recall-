@@ -340,5 +340,45 @@ export const questions = [
       ['Ý nghĩa phương pháp luận của luận điểm?','Xuất phát từ thực tiễn, lấy thực tiễn kiểm nghiệm tri thức; chống duy cảm, duy lý/giáo điều và duy ý chí, xa rời thực tiễn.']
     ],
     links:['Câu 6: nguyên tắc toàn diện yêu cầu nhận thức sự vật trong các mối liên hệ; Câu 9 trình bày các giai đoạn và con đường biện chứng của quá trình nhận thức.']
+  },  {
+    id:10,marks:4,
+    title:'Trình bày mối quan hệ giữa nhận thức cảm tính và nhận thức lý tính trong nhận thức luận duy vật biện chứng? Cho ví dụ.',
+    short:'Quan hệ cảm tính và lý tính',
+    structure:['Nhận thức cảm tính: khái niệm và đặc điểm (1,0đ)','Nhận thức lý tính: khái niệm và đặc điểm (1,0đ)','Mối quan hệ biện chứng (1,5đ)','Ví dụ đơn giản (0,5đ)'],
+    sections:[
+      {title:'I. Nhận thức cảm tính',marks:'1,0 điểm',points:[
+        'Khái niệm: là giai đoạn đầu tiên của quá trình nhận thức; con người phản ánh sự vật, hiện tượng một cách trực tiếp thông qua các giác quan.',
+        'Ba hình thức: cảm giác, tri giác, biểu tượng.',
+        'Đặc điểm: phản ánh trực tiếp đối tượng bằng giác quan; chủ yếu phản ánh cái bề ngoài, có thể phản ánh cả cái tất nhiên và ngẫu nhiên, bản chất và không bản chất.'
+      ],keywords:['Giai đoạn đầu tiên','Trực tiếp qua giác quan','Cảm giác – Tri giác – Biểu tượng','Bề ngoài; cả tất nhiên/ngẫu nhiên, bản chất/không bản chất']},
+      {title:'II. Nhận thức lý tính',marks:'1,0 điểm',points:[
+        'Khái niệm: là giai đoạn tiếp theo, phản ánh sự vật một cách gián tiếp, khái quát và sâu sắc hơn thông qua tư duy.',
+        'Ba hình thức: khái niệm, phán đoán, suy luận (suy lý).',
+        'Đặc điểm: nhận thức khái quát và gián tiếp; phản ánh các mối liên hệ bản chất, tất nhiên, bên trong của sự vật.'
+      ],keywords:['Giai đoạn tiếp theo','Gián tiếp, khái quát','Khái niệm – Phán đoán – Suy luận','Bản chất, tất nhiên, bên trong']},
+      {title:'III. Mối quan hệ biện chứng',marks:'1,5 điểm',points:[
+        'Nhận thức cảm tính là cơ sở, tiền đề cho nhận thức lý tính: cung cấp tài liệu, dữ liệu ban đầu; không có cảm tính thì không có cơ sở hình thành lý tính.',
+        'Nhận thức lý tính tác động trở lại, chi phối và định hướng nhận thức cảm tính; giúp con người hiểu sâu hơn, không dừng ở biểu hiện bề ngoài.',
+        'Hai giai đoạn thống nhất hữu cơ, không tách rời; đan xen, bổ sung và hỗ trợ lẫn nhau trong quá trình nhận thức.'
+      ],keywords:['Cảm tính → cơ sở, dữ liệu cho lý tính','Lý tính → tác động trở lại, định hướng cảm tính','Thống nhất hữu cơ, đan xen, bổ sung']},
+      {title:'IV. Ví dụ minh họa',marks:'0,5 điểm',points:[
+        'Quan sát nước: bằng giác quan, ta thấy nước trong suốt, không màu và ở thể lỏng. Đây là nhận thức cảm tính.',
+        'Dựa trên phân tích và kiến thức khoa học, ta biết nước có thành phần phân tử H₂O. Đây là nhận thức lý tính.',
+        'Quan sát và trải nghiệm ban đầu cung cấp dữ liệu cho tư duy; tri thức lý tính giúp ta hiểu sâu hơn về nước.'
+      ],keywords:['Quan sát nước: trong suốt, không màu, thể lỏng → cảm tính','Phân tích: thành phần H₂O → lý tính','Cảm tính cung cấp dữ liệu; lý tính giúp hiểu sâu'] }
+    ],
+    recall:[
+      ['Nhận thức cảm tính là gì?','Giai đoạn đầu tiên, phản ánh sự vật trực tiếp thông qua các giác quan.'],
+      ['Ba hình thức của nhận thức cảm tính?','Cảm giác, tri giác, biểu tượng.'],
+      ['Đặc điểm của nhận thức cảm tính?','Phản ánh trực tiếp bằng giác quan; chủ yếu phản ánh cái bề ngoài, cả cái tất nhiên/ngẫu nhiên và bản chất/không bản chất.'],
+      ['Nhận thức lý tính là gì?','Giai đoạn tiếp theo, phản ánh sự vật gián tiếp, khái quát và sâu sắc hơn thông qua tư duy.'],
+      ['Ba hình thức của nhận thức lý tính?','Khái niệm, phán đoán, suy luận (suy lý).'],
+      ['Đặc điểm của nhận thức lý tính?','Nhận thức khái quát, gián tiếp; phản ánh mối liên hệ bản chất, tất nhiên, bên trong.'],
+      ['Nhận thức cảm tính có vai trò gì đối với nhận thức lý tính?','Là cơ sở, tiền đề; cung cấp tài liệu và dữ liệu ban đầu cho nhận thức lý tính.'],
+      ['Nhận thức lý tính tác động trở lại cảm tính như thế nào?','Chi phối, định hướng và giúp nhận thức cảm tính sâu sắc hơn, vượt khỏi biểu hiện bề ngoài.'],
+      ['Mối quan hệ chung giữa hai giai đoạn?','Thống nhất hữu cơ, không tách rời; đan xen, bổ sung và hỗ trợ lẫn nhau.'],
+      ['Ví dụ nước minh họa hai giai đoạn thế nào?','Thấy nước trong suốt, không màu, ở thể lỏng bằng giác quan là cảm tính; phân tích và biết thành phần phân tử H₂O là lý tính.']
+    ],
+    links:['Câu 9: cùng trình bày nhận thức cảm tính và lý tính; Câu 9 mở rộng sang con đường nhận thức quay trở về thực tiễn, còn Câu 10 tập trung phân tích mối quan hệ giữa hai giai đoạn.']
   },
 ];
