@@ -259,4 +259,35 @@ export const questions = [
     links:['Câu 3: phương pháp biện chứng xem xét sự vật trong vận động và phát triển; Câu 7 giải thích phương thức phát triển qua tích lũy lượng và bước nhảy về chất.','Câu 6: nguyên tắc toàn diện và quy luật Lượng – Chất đều thuộc phép biện chứng duy vật.']
   }
 
+  {
+    id:8,marks:4,title:'Có thể đồng nhất chất của sự vật với thuộc tính của sự vật được không? Tại sao?',short:'Chất và thuộc tính',
+    structure:['Khái niệm Chất và Thuộc tính (1đ)','Vì sao không thể đồng nhất? (3đ)','Ví dụ minh họa'],
+    sections:[
+      {title:'I. Khái niệm Chất và Thuộc tính',marks:'1,0 điểm',points:[
+        'Chất là phạm trù triết học chỉ tính quy định khách quan vốn có của sự vật, hiện tượng; là sự thống nhất hữu cơ của các thuộc tính, yếu tố làm cho sự vật là nó mà không phải sự vật khác.',
+        'Thuộc tính chỉ những đặc điểm, tính chất của sự vật, hiện tượng; được bộc lộ thông qua sự tác động qua lại trực tiếp hoặc gián tiếp giữa sự vật đó với sự vật khác.'
+      ],keywords:['Chất: tính quy định khách quan vốn có','Thống nhất hữu cơ các thuộc tính, yếu tố','Thuộc tính: đặc điểm, tính chất','Bộc lộ qua tác động qua lại']},
+      {title:'II. Vì sao không thể đồng nhất Chất với Thuộc tính?',marks:'3,0 điểm',points:[
+        'Luận điểm 1: Chất là tổng hợp các thuộc tính khách quan vốn có, nhưng chỉ những thuộc tính cơ bản mới tạo thành chất. Thuộc tính gồm cơ bản và không cơ bản; thuộc tính cơ bản quy định sự tồn tại, vận động và phát triển của sự vật. Khi thuộc tính cơ bản thay đổi hoặc mất đi thì chất của sự vật thay đổi hoặc mất đi.',
+        'Sự phân chia thuộc tính cơ bản và không cơ bản mang tính tương đối, phụ thuộc vào các mối quan hệ cụ thể. Một sự vật có nhiều thuộc tính, biểu hiện qua những quan hệ khác nhau, nên có thể có nhiều chất.',
+        'Luận điểm 2: Chất còn được xác định bởi cấu trúc của sự vật, tức phương thức liên kết giữa các thuộc tính, yếu tố cấu thành.',
+        'Chất không chỉ phụ thuộc vào bản thân các yếu tố cấu thành mà còn phụ thuộc vào cách chúng liên kết. Khi phương thức liên kết thay đổi, chất có thể thay đổi dù bản thân các yếu tố cấu thành không thay đổi.'
+      ],keywords:['Chỉ thuộc tính cơ bản tạo thành chất','Cơ bản / không cơ bản','Phân chia mang tính tương đối, tùy quan hệ','Một sự vật có thể có nhiều chất','Chất phụ thuộc cấu trúc / phương thức liên kết','Liên kết đổi → chất có thể đổi dù yếu tố giữ nguyên']},
+      {title:'III. Ví dụ minh họa',points:[
+        'Kim cương và than chì đều được cấu tạo từ nguyên tử carbon, nhưng cấu trúc liên kết khác nhau nên có tính chất và chất khác nhau. Ví dụ này cho thấy chất không chỉ phụ thuộc vào yếu tố cấu thành mà còn phụ thuộc vào phương thức liên kết giữa chúng.',
+        'Có thể dùng ví dụ kim loại: các thuộc tính như dẫn điện, dẫn nhiệt, tính dẻo và ánh kim cùng thống nhất tạo nên những đặc trưng của kim loại; một thuộc tính riêng lẻ không thể đại diện đầy đủ cho chất.'
+      ],keywords:['Kim cương và than chì: cùng carbon, cấu trúc khác, chất khác','Kim loại: nhiều thuộc tính cơ bản cùng thống nhất']}
+    ],
+    recall:[
+      ['Chất là gì?','Phạm trù triết học chỉ tính quy định khách quan vốn có; là sự thống nhất hữu cơ các thuộc tính, yếu tố làm sự vật là nó mà không phải sự vật khác.'],
+      ['Thuộc tính là gì?','Những đặc điểm, tính chất của sự vật, hiện tượng; bộc lộ qua tác động qua lại trực tiếp hoặc gián tiếp.'],
+      ['Có thể đồng nhất Chất với Thuộc tính không?','Không. Chất là sự thống nhất hữu cơ của nhiều thuộc tính, không phải một thuộc tính riêng lẻ.'],
+      ['Vì sao chỉ thuộc tính cơ bản mới tạo thành chất?','Vì thuộc tính cơ bản quy định sự tồn tại, vận động và phát triển của sự vật; khi chúng thay đổi hoặc mất đi, chất có thể thay đổi hoặc mất đi.'],
+      ['Vì sao nói sự phân chia thuộc tính cơ bản và không cơ bản mang tính tương đối?','Vì tính cơ bản phụ thuộc vào mối quan hệ cụ thể; trong những quan hệ khác nhau, thuộc tính giữ vai trò cơ bản có thể khác nhau.'],
+      ['Vì sao một sự vật có thể có nhiều chất?','Vì sự vật có nhiều thuộc tính và chất được bộc lộ qua những mối quan hệ khác nhau.'],
+      ['Cấu trúc ảnh hưởng đến chất như thế nào?','Chất phụ thuộc vào phương thức liên kết giữa các yếu tố; liên kết thay đổi có thể làm chất thay đổi dù yếu tố cấu thành không đổi.'],
+      ['Ví dụ nào chứng minh vai trò của cấu trúc?','Kim cương và than chì đều là carbon nhưng cấu trúc liên kết khác nhau nên có tính chất và chất khác nhau.']
+    ],
+    links:['Câu 7: cùng làm rõ khái niệm Chất; Câu 8 tập trung phân biệt Chất với Thuộc tính và vai trò của cấu trúc, còn Câu 7 đặt Chất trong quy luật chuyển hóa Lượng – Chất.']
+  },
 ];
