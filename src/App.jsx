@@ -1,5 +1,5 @@
 import React, { useMemo, useState, useEffect } from 'react';
-import { questions } from './data';
+import { questions, chapters } from './data';
 
 const modes = [
   {id:'map',label:'Knowledge Map',sub:'Sơ đồ kiến thức',icon:'⌘'},
@@ -35,17 +35,27 @@ function App(){
   const [weaknesses,setWeaknesses]=useState(()=>readStored('philo-weakness-v2'));
   const [randomCard,setRandomCard]=useState(null);
   const q=questions.find(x=>x.id===qid)||questions[0];
+  const rootQuestions=questions.filter(item=>!item.parentId);
+  const childQuestions=(q.includedQuestionIds||[]).map(id=>questions.find(item=>item.id===id)).filter(Boolean);
+  const displayedSections=[
+    ...q.sections,
+    ...childQuestions.flatMap(child=>child.sections.map(section=>({...section,title:'Câu '+child.id+' · '+section.title,sourceQuestionId:child.id})))
+  ];
+  const activeRecallCards=[
+    ...q.recall.map((card,i)=>({card,qid:q.id,index:i})),
+    ...childQuestions.flatMap(child=>child.recall.map((card,i)=>({card,qid:child.id,index:i})))
+  ];
 
   useEffect(()=>{localStorage.setItem('philo-status-v2',JSON.stringify(statuses));},[statuses]);
   useEffect(()=>{localStorage.setItem('philo-weakness-v2',JSON.stringify(weaknesses));},[weaknesses]);
 
-  const structureCards=useMemo(()=>q.sections.map((s,i)=>({
+  const structureCards=useMemo(()=>displayedSections.map((s,i)=>({
     id:q.id+'-structure-'+i,
     front:'Hãy tự trình bày: '+s.title,
     back:s.points,
     keywords:s.keywords||[],
     label:'PHẦN '+(i+1)
-  })),[q]);
+  })),[q,displayedSections]);
   const keywordCards=useMemo(()=>q.sections.flatMap((s,i)=>(s.keywords||[]).map((k,j)=>({
     id:q.id+'-keyword-'+i+'-'+j,
     front:'Từ khóa này thuộc ý nào?\n'+k,
@@ -53,11 +63,11 @@ function App(){
     keywords:[k],
     label:'TỪ KHÓA'
   }))),[q]);
-  const recallCards=useMemo(()=>q.recall.map(([front,back],i)=>({
-    id:q.id+'-recall-'+i,front,back:[back],label:'CÂU HỎI GỢI NHỚ'
-  })),[q]);
+  const recallCards=useMemo(()=>activeRecallCards.map(({card:[front,back],qid:sourceId,index:i})=>({
+    id:sourceId+'-recall-'+i,front,back:[back],label:sourceId===q.id?'CÂU '+q.id+' · GỢI NHỚ':'CÂU '+sourceId+' · KIẾN THỨC LỒNG TRONG CÂU '+q.id
+  })),[q,activeRecallCards]);
   const reviewCards=useMemo(()=>{
-    const all=questions.flatMap(item=>item.recall.map(([front,back],i)=>({id:item.id+'-recall-'+i,qid:item.id,front,back:[back],label:'CÂU '+item.id})));
+    const all=rootQuestions.flatMap(item=>[...item.recall.map(([front,back],i)=>({id:item.id+'-recall-'+i,qid:item.id,front,back:[back],label:'CÂU '+item.id})),...(item.includedQuestionIds||[]).flatMap(childId=>{const child=questions.find(x=>x.id===childId);return child?child.recall.map(([front,back],j)=>({id:child.id+'-recall-'+j,qid:child.id,front,back:[back],label:'CÂU '+child.id+' · LỒNG TRONG CÂU '+item.id})):[]})]);
     const due=all.filter(c=>statuses[c.id]==='review'||statuses[c.id]==='learning');
     return due.length?due:all.filter(c=>statuses[c.id]!=='remembered');
   },[statuses]);
@@ -66,13 +76,14 @@ function App(){
   }));
   const cards=mode==='structure'?structureCards:mode==='keyword'?keywordCards:mode==='concept'?activeConcepts:mode==='review'?reviewCards:recallCards;
   const activeCard=mode==='random'?(randomCard||recallCards[0]):cards.length?cards[index%cards.length]:null;
-  const allRecallCards=questions.flatMap(item=>item.recall.map((_,i)=>({id:item.id+'-recall-'+i})));
+  const allRecallCards=rootQuestions.flatMap(item=>[...item.recall.map((_,i)=>({id:item.id+'-recall-'+i})),...(item.includedQuestionIds||[]).flatMap(childId=>{const child=questions.find(x=>x.id===childId);return child?child.recall.map((_,i)=>({id:child.id+'-recall-'+i})):[]})]);
   const remembered=allRecallCards.filter(c=>statuses[c.id]==='remembered').length;
   const reviewCount=allRecallCards.filter(c=>statuses[c.id]==='review'||statuses[c.id]==='learning').length;
   const questionCount=questions.length;
   const questionProgress=questions.map(item=>{
-    const total=item.recall.length;
-    const done=item.recall.filter((_,i)=>statuses[item.id+'-recall-'+i]==='remembered').length;
+    const childCards=(item.includedQuestionIds||[]).flatMap(childId=>{const child=questions.find(x=>x.id===childId);return child?child.recall.map((_,i)=>child.id+'-recall-'+i):[]});
+    const total=item.recall.length+childCards.length;
+    const done=item.recall.filter((_,i)=>statuses[item.id+'-recall-'+i]==='remembered').length+childCards.filter(id=>statuses[id]==='remembered').length;
     return {...item,done,total};
   });
 
@@ -93,13 +104,13 @@ function App(){
   }
   function next(){
     if(mode==='random'){
-      const pool=questions.flatMap(item=>item.recall.map(([front,back],i)=>({id:item.id+'-recall-'+i,qid:item.id,front,back:[back],label:'CÂU '+item.id})));
+      const pool=rootQuestions.flatMap(item=>[...item.recall.map(([front,back],i)=>({id:item.id+'-recall-'+i,qid:item.id,front,back:[back],label:'CÂU '+item.id})),...(item.includedQuestionIds||[]).flatMap(childId=>{const child=questions.find(x=>x.id===childId);return child?child.recall.map(([front,back],i)=>({id:child.id+'-recall-'+i,qid:child.id,front,back:[back],label:'CÂU '+child.id+' · LỒNG TRONG CÂU '+item.id})):[]})]);
       const c=pool[Math.floor(Math.random()*pool.length)];
       setRandomCard(c);
     } else setIndex(i=>(i+1)%Math.max(cards.length,1));
     setRevealed(false);
   }
-  const sectionDone=q.recall.filter((_,i)=>statuses[q.id+'-recall-'+i]==='remembered').length;
+  const sectionDone=activeRecallCards.filter(({qid:sourceId,index:i})=>statuses[sourceId+'-recall-'+i]==='remembered').length;
   const currentStatus=activeCard?statuses[activeCard.id]||'new':'new';
   const activeWeakness=activeCard?weaknesses[activeCard.id]||'':'';
 
@@ -118,11 +129,11 @@ function App(){
       <div className="page">
         <section className="welcome"><div><span className="eyebrow">PHILOSOPHY · ACTIVE RECALL</span><h1>Hiểu cấu trúc.<br/><em>Gọi lại kiến thức.</em></h1><p>Học theo khung ý, ghi nhớ bằng từ khóa và tự kiểm tra theo từng lớp.</p></div><div className="overview-card"><span className="overline">MEMORY OVERVIEW</span><div className="overview-numbers"><b>{remembered}</b><span>/ {questions.reduce((n,x)=>n+x.recall.length,0)} thẻ đã nhớ</span></div><div className="progress-line"><i style={{width:(remembered/Math.max(questions.reduce((n,x)=>n+x.recall.length,0),1)*100)+'%'}}/></div><div className="overview-foot"><span>{reviewCount} thẻ đang cần ôn</span><span>{Math.round(remembered/Math.max(questions.reduce((n,x)=>n+x.recall.length,0),1)*100)}%</span></div></div></section>
 
-        <section className="question-area"><div className="section-head"><div><span className="eyebrow">KNOWLEDGE BANK</span><h2>Ngân hàng câu hỏi</h2></div><span className="small-muted">Một hệ thống chung · liên kết kiến thức giữa các câu</span></div><div className="question-grid">{questionProgress.map(item=><button key={item.id} className={'question-card '+(qid===item.id?'current':'')} onClick={()=>chooseQuestion(item.id)}><span className="q-index">Q{String(item.id).padStart(2,'0')}</span><span className="q-name">{item.short}</span><span className="q-score">{item.marks} ĐIỂM</span><div className="q-progress"><i style={{width:(item.done/Math.max(item.total,1)*100)+'%'}}/></div><span className="q-progress-label">{item.done}/{item.total} thẻ nhớ</span></button>)}</div></section>
+        <section className="question-area"><div className="section-head"><div><span className="eyebrow">KNOWLEDGE BANK</span><h2>Ngân hàng câu hỏi</h2></div><span className="small-muted">Một hệ thống chung · liên kết kiến thức giữa các câu</span></div><div className="chapter-list">{chapters.map(ch=><section className="chapter-block" key={ch.id}><div className="chapter-title">{ch.title}</div>{ch.parts.map(part=><div className="chapter-part" key={part.id}><div className="part-title">{part.title}</div><div className="question-grid">{part.questionIds.filter(id=>!questions.find(x=>x.id===id)?.parentId).map(id=>{const item=questionProgress.find(x=>x.id===id);const children=(item.includedQuestionIds||[]).map(childId=>questionProgress.find(x=>x.id===childId)).filter(Boolean);return <div className="question-family" key={item.id}><button className={'question-card '+(qid===item.id?'current':'')} onClick={()=>chooseQuestion(item.id)}><span className="q-index">Q{String(item.id).padStart(2,'0')} · CÂU ÔN CHÍNH</span><span className="q-name">{item.short}</span><span className="q-score">{item.marks} ĐIỂM</span><div className="q-progress"><i style={{width:(item.done/Math.max(item.total,1)*100)+'%'}}/></div><span className="q-progress-label">{item.done}/{item.total} thẻ nhớ · gồm {children.length} câu thành phần</span></button>{children.length>0&&<div className="nested-questions">{children.map(child=><button key={child.id} className={'nested-question '+(qid===child.id?'current':'')} onClick={()=>chooseQuestion(child.id)}><span>↳ Câu {child.id}</span><b>{child.short}</b><small>{child.marks} điểm · vẫn có thể mở riêng</small></button>)}</div>}</div>})}</div></div>)}</section>)}</div></section>
 
-        <section className="active-heading"><div><span className="eyebrow">QUESTION {String(q.id).padStart(2,'0')} · {q.marks} MARKS</span><h2>{q.title}</h2></div><div className="active-tools"><span className="completion">{sectionDone}/{q.recall.length} thẻ đã nhớ</span><button className="outline-btn" onClick={()=>switchMode('random')}>Trộn câu ↗</button></div></section>
+        <section className="active-heading"><div><span className="eyebrow">{q.chapterId==='ch1'?'CHƯƠNG 1':'CHƯƠNG 2'} · {q.parentId?'CÂU THÀNH PHẦN':'CÂU ÔN CHÍNH'} · QUESTION {String(q.id).padStart(2,'0')} · {q.marks} MARKS</span><h2>{q.title}</h2></div><div className="active-tools"><span className="completion">{sectionDone}/{q.recall.length} thẻ đã nhớ</span><button className="outline-btn" onClick={()=>switchMode('random')}>Trộn câu ↗</button></div></section>
 
-        {mode==='map'&&<div className="map-layout"><section className="panel map-panel"><div className="panel-title"><div><span className="eyebrow">01 / KNOWLEDGE MAP</span><h3>Khung kiến thức và luận điểm</h3></div><span className="panel-count">{q.sections.length} PHẦN</span></div><div className="structure-overview">{q.structure.map((item,i)=><div className="structure-node" key={i}><span>{String(i+1).padStart(2,'0')}</span><b>{item}</b></div>)}</div><div className="map-sections">{q.sections.map((s,i)=><article className="map-section" key={i}><button className="map-toggle" onClick={()=>setExpanded(old=>({...old,[i]:!old[i]}))}><span className="map-number">{String(i+1).padStart(2,'0')}</span><span className="map-heading"><small>PHẦN {i+1}{s.marks?' · '+s.marks:''}</small><b>{s.title}</b><em>{s.points.length} luận điểm · {(s.keywords||[]).length} từ khóa</em></span><span className="toggle">{expanded[i]?'−':'+'}</span></button>{expanded[i]&&<div className="map-body"><ol>{s.points.map((point,j)=><li key={j}><span>{String(j+1).padStart(2,'0')}</span><p>{point}</p></li>)}</ol><div className="keyword-cloud"><small>KEYWORDS</small>{(s.keywords||[]).map(k=><i key={k}>{k}</i>)}</div></div>}</article>)}</div></section><aside className="right-rail"><div className="rail-card dark"><span className="eyebrow">RECALL ROUTE</span><h3>{q.short}</h3><p>{q.structure.length} nhánh chính. Bắt đầu từ khung, đi xuống luận điểm, kết thúc bằng từ khóa.</p><button onClick={()=>switchMode('structure')}>Recall by Structure <b>→</b></button></div><div className="rail-card"><span className="eyebrow">LINKED KNOWLEDGE</span>{q.links.map((link,i)=><p className="link-line" key={i}><span>↳</span>{link}</p>)}</div><div className="rail-card"><span className="eyebrow">QUICK STATUS</span><div className="status-row"><span>Đã nhớ</span><b>{sectionDone}/{q.recall.length}</b></div><div className="status-row"><span>Cần ôn</span><b>{q.recall.filter((_,i)=>statuses[q.id+'-recall-'+i]==='review').length}</b></div><button className="rail-action" onClick={()=>switchMode('review')}>Mở danh sách ôn tập →</button></div></aside></div>}
+        {mode==='map'&&<div className="map-layout"><section className="panel map-panel"><div className="panel-title"><div><span className="eyebrow">01 / KNOWLEDGE MAP</span><h3>Khung kiến thức và luận điểm</h3></div><span className="panel-count">{displayedSections.length} PHẦN</span></div><div className="structure-overview">{q.structure.map((item,i)=><div className="structure-node" key={i}><span>{String(i+1).padStart(2,'0')}</span><b>{item}</b></div>)}</div><div className="map-sections">{displayedSections.map((s,i)=><article className={'map-section '+(s.sourceQuestionId?'nested-map-section':'')} key={i}><button className="map-toggle" onClick={()=>setExpanded(old=>({...old,[i]:!old[i]}))}><span className="map-number">{String(i+1).padStart(2,'0')}</span><span className="map-heading"><small>PHẦN {i+1}{s.marks?' · '+s.marks:''}</small><b>{s.title}</b><em>{s.points.length} luận điểm · {(s.keywords||[]).length} từ khóa</em></span><span className="toggle">{expanded[i]?'−':'+'}</span></button>{expanded[i]&&<div className="map-body"><ol>{s.points.map((point,j)=><li key={j}><span>{String(j+1).padStart(2,'0')}</span><p>{point}</p></li>)}</ol><div className="keyword-cloud"><small>KEYWORDS</small>{(s.keywords||[]).map(k=><i key={k}>{k}</i>)}</div></div>}</article>)}</div></section><aside className="right-rail"><div className="rail-card dark"><span className="eyebrow">RECALL ROUTE</span><h3>{q.short}</h3><p>{q.structure.length} nhánh chính. Bắt đầu từ khung, đi xuống luận điểm, kết thúc bằng từ khóa.</p><button onClick={()=>switchMode('structure')}>Recall by Structure <b>→</b></button></div><div className="rail-card"><span className="eyebrow">LINKED KNOWLEDGE</span>{q.links.map((link,i)=><p className="link-line" key={i}><span>↳</span>{link}</p>)}</div><div className="rail-card"><span className="eyebrow">QUICK STATUS</span><div className="status-row"><span>Đã nhớ</span><b>{sectionDone}/{q.recall.length}</b></div><div className="status-row"><span>Cần ôn</span><b>{q.recall.filter((_,i)=>statuses[q.id+'-recall-'+i]==='review').length}</b></div><button className="rail-action" onClick={()=>switchMode('review')}>Mở danh sách ôn tập →</button></div></aside></div>}
 
         {mode!=='map'&&<section className="training-layout"><div className="training-main"><div className="training-intro"><span className="eyebrow">{modes.find(m=>m.id===mode)?.label.toUpperCase()}</span><h3>{mode==='structure'?'Nhớ theo từng nhánh kiến thức':mode==='keyword'?'Gọi lại từ khóa, không nhìn đáp án':mode==='concept'?'Nhận diện điểm khác biệt cốt lõi':mode==='review'?'Tập trung vào phần chưa vững':'Trộn câu hỏi từ toàn bộ ngân hàng'}</h3><p>{mode==='structure'?'Đọc tên phần, tự dựng lại các luận điểm theo đúng thứ tự.':mode==='keyword'?'Nhìn từ khóa và tự nói rõ nó đại diện cho ý nào.':mode==='concept'?'Tự phân biệt hai khái niệm trước khi mở phần đối chiếu.':mode==='review'?'Các thẻ đánh dấu cần ôn hoặc đang học sẽ được ưu tiên.':'Mỗi lượt lấy một thẻ từ các câu đã có trong ngân hàng.'}</p></div>
           {activeCard?<div className="recall-card"><div className="recall-top"><span>{activeCard.label||('QUESTION '+qid)} · {mode==='random'?'MIXED':(index+1)+' / '+cards.length}</span><span className={'state-pill '+currentStatus}>{currentStatus==='remembered'?'ĐÃ NHỚ':currentStatus==='review'?'CẦN ÔN':currentStatus==='learning'?'ĐANG HỌC':'CHƯA ĐÁNH DẤU'}</span></div><div className="prompt-label">PROMPT / SELF-TEST</div><h2>{activeCard.front}</h2>{revealed?<div className="answer-panel"><span>GỢI NHỚ / ANSWER</span>{activeCard.back.map((line,i)=><p key={i}>{line}</p>)}{activeCard.keywords?.length>0&&<div className="answer-keywords">{activeCard.keywords.map(k=><i key={k}>{k}</i>)}</div>}</div>:<div className="recall-hint"><span>↳</span> Hãy tự trả lời trước. Khi đã nhớ được ý chính, mới mở gợi ý.</div>}<div className="card-controls"><button className="primary-action" onClick={()=>setRevealed(v=>!v)}>{revealed?'ẨN GỢI Ý':'HIỆN GỢI Ý'} <span>{revealed?'↑':'↓'}</span></button><div className="self-rating"><button onClick={()=>mark('review')}>Cần ôn</button><button onClick={()=>mark('learning')}>Đang nhớ</button><button className="known" onClick={()=>mark('remembered')}>Đã nhớ ✓</button></div></div>
