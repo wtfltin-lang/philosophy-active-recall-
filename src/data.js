@@ -290,4 +290,56 @@ export const questions = [
     ],
     links:['Câu 7: cùng làm rõ khái niệm Chất; Câu 8 tập trung phân biệt Chất với Thuộc tính và vai trò của cấu trúc, còn Câu 7 đặt Chất trong quy luật chuyển hóa Lượng – Chất.']
   },
+  {
+    id:9,marks:6,title:'Lênin viết: “Từ trực quan sinh động đến tư duy trừu tượng và từ tư duy trừu tượng đến thực tiễn...” Hãy phân tích luận điểm trên và rút ra ý nghĩa.',short:'Con đường biện chứng của nhận thức',
+    structure:['Nhận thức cảm tính – Trực quan sinh động (2đ)','Nhận thức lý tính – Tư duy trừu tượng (2đ)','Quan hệ giữa hai giai đoạn (0,5đ)','Nhận thức quay trở về thực tiễn (1đ)','Ý nghĩa phương pháp luận (0,5đ)'],
+    sections:[
+      {title:'I. Nhận thức cảm tính – Trực quan sinh động',marks:'2,0 điểm',points:[
+        'Là giai đoạn đầu tiên của quá trình nhận thức; con người nhận thức thế giới trực tiếp thông qua các giác quan.',
+        'Cảm giác: hình thức nhận thức cảm tính thấp nhất; nảy sinh do sự vật tác động trực tiếp vào giác quan, phản ánh từng thuộc tính riêng lẻ.',
+        'Tri giác: sự tổng hợp nhiều cảm giác, phản ánh tương đối trọn vẹn hình ảnh bề ngoài của sự vật khi nó đang tác động trực tiếp vào giác quan.',
+        'Biểu tượng: hình ảnh sự vật được tái tạo, lưu giữ trong óc nhờ trí nhớ khi đối tượng không còn tác động trực tiếp vào giác quan.',
+        'Đặc điểm: phản ánh trực tiếp bằng giác quan; chủ yếu phản ánh cái bề ngoài, chưa nắm được bản chất và quy luật bên trong; có thể phản ánh cả cái tất nhiên/ngẫu nhiên, bản chất/không bản chất.'
+      ],keywords:['Giai đoạn đầu tiên','Trực tiếp qua giác quan','Cảm giác: thuộc tính riêng lẻ','Tri giác: tổng hợp cảm giác, hình ảnh tương đối trọn vẹn','Biểu tượng: hình ảnh lưu giữ trong trí nhớ','Đặc điểm: trực tiếp, bề ngoài']},
+      {title:'II. Nhận thức lý tính – Tư duy trừu tượng',marks:'2,0 điểm',points:[
+        'Là giai đoạn nhận thức gián tiếp, dựa trên năng lực phân tích và khái quát hóa để phản ánh sự vật đầy đủ, sâu sắc hơn.',
+        'Khái niệm: hình thức cơ bản của tư duy trừu tượng, phản ánh khái quát, gián tiếp những thuộc tính chung có tính bản chất của một nhóm sự vật, hiện tượng.',
+        'Phán đoán: hình thức liên kết các khái niệm để khẳng định hoặc phủ định một thuộc tính của sự vật, hiện tượng; thường biểu hiện bằng câu trần thuật/mệnh đề.',
+        'Suy luận (suy lý): liên kết các phán đoán đã biết, đã được chứng minh để rút ra phán đoán mới, tức tri thức mới.',
+        'Đặc điểm: nhận thức khái quát và gián tiếp; phản ánh các mối liên hệ bản chất, tất nhiên, bên trong; giúp nhận thức sự vật sâu sắc hơn.'
+      ],keywords:['Gián tiếp, phân tích, khái quát hóa','Khái niệm: thuộc tính chung, bản chất','Phán đoán: liên kết khái niệm, khẳng định/phủ định','Suy luận: liên kết phán đoán → tri thức mới','Đặc điểm: khái quát, gián tiếp, bản chất']},
+      {title:'III. Quan hệ giữa nhận thức cảm tính và nhận thức lý tính',marks:'0,5 điểm',points:[
+        'Nhận thức cảm tính là cơ sở, cung cấp tài liệu và dữ liệu ban đầu cho nhận thức lý tính; không có cảm tính thì không có cơ sở hình thành lý tính.',
+        'Nhận thức lý tính tác động trở lại, định hướng nhận thức cảm tính, giúp con người vượt khỏi cái bề ngoài để nhận thức bản chất.',
+        'Hai giai đoạn thống nhất hữu cơ, đan xen và hỗ trợ lẫn nhau trong quá trình nhận thức.'
+      ],keywords:['Cảm tính → cơ sở, dữ liệu cho lý tính','Lý tính → định hướng, soi sáng cảm tính','Thống nhất hữu cơ, đan xen, hỗ trợ']},
+      {title:'IV. Nhận thức quay trở về thực tiễn',marks:'1,0 điểm',points:[
+        'Nhận thức không dừng lại ở tư duy trừu tượng mà phải quay trở về thực tiễn.',
+        'Thực tiễn là mục đích của nhận thức: tri thức lý tính phải được vận dụng vào hoạt động thực tiễn để cải tạo thế giới khách quan, phục vụ con người.',
+        'Thực tiễn là tiêu chuẩn kiểm tra chân lý: chỉ thông qua thực tiễn mới kiểm nghiệm được tri thức là đúng hay sai, là chân lý hay sai lầm.',
+        'Lênin khái quát: “Từ trực quan sinh động đến tư duy trừu tượng và từ tư duy trừu tượng đến thực tiễn – đó là con đường biện chứng của sự nhận thức chân lý, nhận thức thực tại khách quan”.'
+      ],keywords:['Không dừng ở lý luận','Thực tiễn là mục đích: vận dụng, cải tạo thế giới','Thực tiễn là tiêu chuẩn kiểm tra chân lý','Cảm tính → Lý tính → Thực tiễn']},
+      {title:'V. Ý nghĩa phương pháp luận',marks:'0,5 điểm',points:[
+        'Trong nhận thức và hoạt động thực tiễn phải xuất phát từ thực tiễn, bám sát thực tiễn và lấy thực tiễn làm thước đo kiểm nghiệm giá trị của tri thức.',
+        'Chống chủ nghĩa duy cảm: tuyệt đối hóa nhận thức cảm tính, hạ thấp lý luận.',
+        'Chống chủ nghĩa duy lý, bệnh giáo điều: tuyệt đối hóa lý tính, coi thường kinh nghiệm và thực tiễn.',
+        'Chống bệnh duy ý chí, xa rời thực tiễn trong nhận thức và chỉ đạo hành động.'
+      ],keywords:['Xuất phát từ thực tiễn','Lấy thực tiễn làm thước đo tri thức','Chống duy cảm','Chống duy lý/giáo điều','Chống duy ý chí, xa rời thực tiễn']}
+    ],
+    recall:[
+      ['Con đường biện chứng của nhận thức gồm những chặng nào?','Từ trực quan sinh động đến tư duy trừu tượng, rồi từ tư duy trừu tượng trở về thực tiễn.'],
+      ['Nhận thức cảm tính là gì?','Giai đoạn đầu tiên, nhận thức trực tiếp thế giới thông qua các giác quan.'],
+      ['Ba hình thức của nhận thức cảm tính?','Cảm giác, tri giác, biểu tượng.'],
+      ['Phân biệt cảm giác, tri giác và biểu tượng?','Cảm giác phản ánh thuộc tính riêng lẻ; tri giác tổng hợp cảm giác thành hình ảnh tương đối trọn vẹn khi sự vật đang tác động; biểu tượng là hình ảnh được tái tạo trong trí nhớ khi sự vật không còn tác động trực tiếp.'],
+      ['Hai đặc điểm của nhận thức cảm tính?','Phản ánh trực tiếp bằng giác quan; chủ yếu phản ánh cái bề ngoài, chưa nắm bản chất và quy luật bên trong.'],
+      ['Nhận thức lý tính là gì?','Giai đoạn nhận thức gián tiếp, dựa vào phân tích và khái quát hóa để phản ánh sự vật sâu sắc hơn.'],
+      ['Ba hình thức của nhận thức lý tính?','Khái niệm, phán đoán, suy luận (suy lý).'],
+      ['Phân biệt khái niệm, phán đoán và suy luận?','Khái niệm phản ánh khái quát thuộc tính chung có tính bản chất; phán đoán liên kết khái niệm để khẳng định/phủ định; suy luận liên kết phán đoán đã biết để rút ra tri thức mới.'],
+      ['Hai đặc điểm của nhận thức lý tính?','Nhận thức khái quát, gián tiếp; phản ánh mối liên hệ bản chất, tất nhiên, bên trong.'],
+      ['Quan hệ giữa nhận thức cảm tính và lý tính?','Cảm tính cung cấp cơ sở, dữ liệu cho lý tính; lý tính tác động trở lại, định hướng cảm tính. Hai giai đoạn thống nhất hữu cơ, đan xen và hỗ trợ.'],
+      ['Vì sao nhận thức phải quay trở về thực tiễn?','Thực tiễn là mục đích của nhận thức, nơi vận dụng tri thức để cải tạo thế giới; đồng thời là tiêu chuẩn kiểm tra chân lý.'],
+      ['Ý nghĩa phương pháp luận của luận điểm?','Xuất phát từ thực tiễn, lấy thực tiễn kiểm nghiệm tri thức; chống duy cảm, duy lý/giáo điều và duy ý chí, xa rời thực tiễn.']
+    ],
+    links:['Câu 6: nguyên tắc toàn diện yêu cầu nhận thức sự vật trong các mối liên hệ; Câu 9 trình bày các giai đoạn và con đường biện chứng của quá trình nhận thức.']
+  },
 ];
