@@ -1,5 +1,47 @@
 export const questions = [
   {
+    id: 1, marks: 6,
+    title: 'Vấn đề cơ bản của triết học là gì? Phân tích nội dung vấn đề cơ bản của triết học?',
+    short: 'Vấn đề cơ bản của triết học',
+    structure: ['Khái niệm và hai mặt của vấn đề cơ bản','Vì sao đây là vấn đề cơ bản?','Giải quyết mặt thứ nhất: duy vật, duy tâm, nhị nguyên','Giải quyết mặt thứ hai: khả tri và bất khả tri'],
+    sections: [
+      {title:'I. Khái niệm và hai mặt',points:[
+        'Engels: vấn đề cơ bản lớn của mọi triết học là quan hệ giữa tư duy và tồn tại. Tư duy = ý thức / tinh thần; tồn tại = vật chất / tự nhiên.',
+        'Mặt 1, bản thể luận: vật chất hay ý thức có trước và quyết định cái nào?',
+        'Mặt 2, nhận thức luận: con người có khả năng nhận thức thế giới và bản chất thế giới hay không?'
+      ],keywords:['Engels','Tư duy = ý thức','Tồn tại = vật chất','Bản thể luận','Nhận thức luận']},
+      {title:'II. Vì sao là vấn đề cơ bản?',points:[
+        'Mọi nhà triết học, mọi hệ thống triết học đều phải giải quyết.',
+        'Là nền tảng, chi phối việc giải quyết các vấn đề triết học khác.',
+        'Là căn cứ khách quan phân biệt chủ nghĩa duy vật và chủ nghĩa duy tâm.',
+        'Là cơ sở khoa học, thực tiễn để đánh giá lịch sử tư tưởng và định hướng hoạt động.'
+      ],keywords:['Mọi triết gia','Nền tảng, chi phối','Phân biệt duy vật / duy tâm','Cơ sở khoa học và thực tiễn']},
+      {title:'III. Giải quyết mặt thứ nhất: vật chất và ý thức',points:[
+        'Chủ nghĩa duy vật: vật chất / tự nhiên có trước, ý thức có sau và do vật chất quyết định.',
+        'Duy vật chất phác thời cổ đại: đồng nhất vật chất với dạng cụ thể như nước, lửa, không khí, nguyên tử; trực quan, cảm tính.',
+        'Duy vật siêu hình thế kỷ XVII–XVIII: nhìn thế giới cô lập, tĩnh tại, máy móc.',
+        'Duy vật biện chứng: do Marx và Engels sáng lập, Lenin phát triển; hình thức cao nhất.',
+        'Chủ nghĩa duy tâm: ý thức / tinh thần có trước, quyết định vật chất. Duy tâm chủ quan: ý thức, cảm giác cá nhân (Berkeley, Hume). Duy tâm khách quan: tinh thần khách quan / ý niệm tuyệt đối (Plato, Hegel).',
+        'Nhị nguyên luận: vật chất và ý thức là hai nguyên thể độc lập, song song (Descartes); khi giải quyết vấn đề cụ thể thường nghiêng về duy tâm.'
+      ],keywords:['Duy vật: vật chất trước','Chất phác: dạng cụ thể','Siêu hình: cô lập, tĩnh tại','Biện chứng: Marx, Engels, Lenin','Duy tâm chủ quan: cảm giác cá nhân','Duy tâm khách quan: tinh thần khách quan','Nhị nguyên: hai nguyên thể']},
+      {title:'IV. Giải quyết mặt thứ hai: khả năng nhận thức',points:[
+        'Thuyết khả tri: con người có khả năng nhận thức thế giới và bản chất của nó; đa số nhà duy vật thừa nhận.',
+        'Thuyết bất khả tri: con người không thể nhận thức được bản chất đích thực của thế giới; gắn với Hume và Kant (vật tự nó).'
+      ],keywords:['Khả tri: nhận thức được','Bất khả tri: không nhận thức được bản chất','Hume, Kant']}
+    ],
+    recall:[
+      ['Vấn đề cơ bản của triết học là quan hệ giữa những gì?','Giữa tư duy và tồn tại, hay giữa ý thức và vật chất.'],
+      ['Hai mặt của vấn đề cơ bản là gì?','Bản thể luận: vật chất hay ý thức có trước, quyết định cái nào. Nhận thức luận: con người có thể nhận thức thế giới không.'],
+      ['Bốn lý do vì sao đây là vấn đề cơ bản?','Mọi triết gia phải giải quyết; là nền tảng chi phối vấn đề khác; phân biệt duy vật và duy tâm; làm cơ sở khoa học và thực tiễn.'],
+      ['Mặt thứ nhất có những lập trường nào?','Duy vật, duy tâm và nhị nguyên luận.'],
+      ['Ba hình thức của chủ nghĩa duy vật?','Chất phác cổ đại; siêu hình XVII–XVIII; biện chứng của Marx và Engels, được Lenin phát triển.'],
+      ['Hai hình thức của chủ nghĩa duy tâm?','Duy tâm chủ quan: ý thức / cảm giác cá nhân. Duy tâm khách quan: tinh thần khách quan / ý niệm tuyệt đối.'],
+      ['Nhị nguyên luận là gì?','Coi vật chất và ý thức là hai nguyên thể độc lập, song song; thường nghiêng về duy tâm khi giải quyết vấn đề cụ thể.'],
+      ['Mặt thứ hai có hai thuyết nào?','Khả tri: có thể nhận thức thế giới. Bất khả tri: không thể nhận thức bản chất đích thực của thế giới.']
+    ],
+    links:['Câu 2: cùng khái niệm và hai mặt; Câu 2 tập trung giải thích vì sao vấn đề này là cơ bản.','Câu 4: định nghĩa vật chất của Lenin làm rõ lập trường duy vật và khả năng nhận thức thế giới.']
+  },
+  {
     id: 2, marks: 4,
     title: 'Tại sao mối quan hệ giữa tư duy và tồn tại hay giữa vật chất và ý thức là vấn đề cơ bản của triết học?',
     short: 'Vì sao là vấn đề cơ bản?',
