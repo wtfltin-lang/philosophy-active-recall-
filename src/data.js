@@ -5,7 +5,7 @@ export const chapters = [
     {id:'ch2-p2',title:'Phần 2',questionIds:[6,7,8]},
     {id:'ch2-p3',title:'Phần 3',questionIds:[9,10]}
   ]}
-  ,{id:'ch3',title:'Chương 3',parts:[{id:'ch3-main',title:'Nội dung chương 3',questionIds:[11]}]}
+  ,{id:'ch3',title:'Chương 3',parts:[{id:'ch3-main',title:'Nội dung chương 3',questionIds:[11,12]}]}
 ];
 
 export const questions = [
@@ -426,5 +426,40 @@ export const questions = [
       ['Ba lý do người lao động giữ vai trò quyết định nhất?','(1) Sáng tạo và trực tiếp sử dụng công cụ; hiệu quả công cụ phụ thuộc trình độ, kinh nghiệm, sáng tạo. (2) Là chủ thể quyết định mục đích, nhiệm vụ, quy mô, trình độ, năng suất, hiệu quả sản xuất. (3) Trình độ, kỹ năng và hàm lượng trí tuệ của người lao động ngày càng tăng.']
     ],
     links:['Câu 4: phần ý nghĩa định nghĩa vật chất của Lênin có nhắc đến lực lượng sản xuất trong cơ sở lý luận của chủ nghĩa duy vật lịch sử.']
+  },
+  {
+    id:12,chapterId:'ch3',partId:'ch3-main',marks:4,
+    title:'Trong kết cấu của lực lượng sản xuất (LLSX), yếu tố nào động nhất, cách mạng nhất? Tại sao?',
+    short:'Công cụ lao động: yếu tố động nhất, cách mạng nhất',
+    structure:['Khái niệm LLSX và hai mặt của LLSX (2,0đ)','Kết cấu LLSX','Ba lý do công cụ lao động động nhất, cách mạng nhất (2,0đ)'],
+    sections:[
+      {title:'I. Khái niệm và hai mặt của LLSX',marks:'2,0 điểm',points:[
+        'Lực lượng sản xuất là sự kết hợp giữa người lao động với tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn làm biến đổi các đối tượng vật chất của giới tự nhiên theo nhu cầu nhất định của con người và xã hội.',
+        'Mặt kinh tế – xã hội: người lao động, tức con người có tri thức, kinh nghiệm, kỹ năng lao động và năng lực sáng tạo trong quá trình sản xuất.',
+        'Mặt kinh tế – kỹ thuật: tư liệu sản xuất, là điều kiện vật chất cần thiết để tổ chức sản xuất; gồm đối tượng lao động và tư liệu lao động.'
+      ],keywords:['LLSX = Người lao động + Tư liệu sản xuất','Kinh tế – xã hội: người lao động','Kinh tế – kỹ thuật: tư liệu sản xuất']},
+      {title:'II. Kết cấu của LLSX',points:[
+        'Người lao động: chủ thể có thể lực và trí lực, trực tiếp tham gia quá trình sản xuất.',
+        'Tư liệu sản xuất gồm đối tượng lao động và tư liệu lao động.',
+        'Đối tượng lao động: bộ phận của giới tự nhiên mà lao động tác động vào; gồm loại có sẵn trong tự nhiên và loại đã qua chế biến.',
+        'Tư liệu lao động: vật hoặc hệ thống vật mà con người đặt giữa mình với đối tượng lao động; gồm công cụ lao động và phương tiện lao động.',
+        'Công cụ lao động là bộ phận động nhất, cách mạng nhất của tư liệu lao động.'
+      ],keywords:['Người lao động','Tư liệu sản xuất = Đối tượng lao động + Tư liệu lao động','Tư liệu lao động = Công cụ + Phương tiện','Công cụ lao động: động nhất, cách mạng nhất']},
+      {title:'III. Vì sao công cụ lao động là yếu tố động nhất, cách mạng nhất?',marks:'2,0 điểm',points:[
+        'Thứ nhất, trong lao động sản xuất, con người luôn cải biến và sáng tạo ra công cụ lao động mới để đáp ứng nhu cầu sản xuất: tăng năng suất, giảm thời gian và công sức lao động. Vì vậy, công cụ lao động là yếu tố động nhất.',
+        'Thứ hai, sự thay đổi và phát triển của công cụ lao động thúc đẩy lực lượng sản xuất phát triển không ngừng, kéo theo sự thay đổi của quan hệ sản xuất, từ đó có thể làm thay đổi phương thức sản xuất. Vì vậy, công cụ lao động là yếu tố cách mạng nhất.',
+        'Thứ ba, công cụ lao động là nguyên nhân sâu xa của những biến đổi kinh tế – xã hội trong lịch sử; là thước đo trình độ con người cải biến tự nhiên và là tiêu chuẩn phân biệt các thời đại kinh tế.'
+      ],keywords:['1. Liên tục cải biến, sáng tạo công cụ mới → tăng năng suất, giảm thời gian và công sức','2. Công cụ phát triển → LLSX phát triển → QHSX thay đổi → phương thức sản xuất thay đổi','3. Nguyên nhân sâu xa biến đổi kinh tế – xã hội; thước đo cải biến tự nhiên; tiêu chuẩn phân biệt thời đại kinh tế']}
+    ],
+    recall:[
+      ['Hai mặt của LLSX là gì?','Mặt kinh tế – xã hội: người lao động. Mặt kinh tế – kỹ thuật: tư liệu sản xuất.'],
+      ['Kết cấu LLSX gồm những yếu tố nào?','Người lao động và tư liệu sản xuất; tư liệu sản xuất gồm đối tượng lao động và tư liệu lao động.'],
+      ['Tư liệu lao động gồm những bộ phận nào?','Công cụ lao động và phương tiện lao động.'],
+      ['Yếu tố nào động nhất, cách mạng nhất trong kết cấu LLSX?','Công cụ lao động.'],
+      ['Vì sao công cụ lao động là yếu tố động nhất?','Con người luôn cải biến, sáng tạo công cụ mới để tăng năng suất, giảm thời gian và công sức lao động.'],
+      ['Vì sao công cụ lao động là yếu tố cách mạng nhất?','Công cụ thay đổi và phát triển thúc đẩy LLSX phát triển, kéo theo QHSX thay đổi và có thể làm thay đổi phương thức sản xuất.'],
+      ['Ba vai trò lịch sử của công cụ lao động được nêu trong đáp án?','Là nguyên nhân sâu xa của biến đổi kinh tế – xã hội; thước đo trình độ cải biến tự nhiên; tiêu chuẩn phân biệt các thời đại kinh tế.']
+    ],
+    links:['Câu 11: cùng có phần khái niệm và kết cấu LLSX; Câu 11 hỏi yếu tố quyết định nhất là người lao động, còn Câu 12 hỏi công cụ lao động là yếu tố động nhất, cách mạng nhất. Hai câu liên quan nhưng không phải câu con của nhau.']
   },
 ];
