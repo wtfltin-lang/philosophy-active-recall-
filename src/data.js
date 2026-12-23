@@ -5,7 +5,7 @@ export const chapters = [
     {id:'ch2-p2',title:'Phần 2',questionIds:[6,7,8]},
     {id:'ch2-p3',title:'Phần 3',questionIds:[9,10]}
   ]}
-  ,{id:'ch3',title:'Chương 3',parts:[{id:'ch3-main',title:'Nội dung chương 3',questionIds:[11,12]}]}
+  ,{id:'ch3',title:'Chương 3',parts:[{id:'ch3-main',title:'Nội dung chương 3',questionIds:[11,12,13]}]}
 ];
 
 export const questions = [
@@ -461,5 +461,46 @@ export const questions = [
       ['Ba vai trò lịch sử của công cụ lao động được nêu trong đáp án?','Là nguyên nhân sâu xa của biến đổi kinh tế – xã hội; thước đo trình độ cải biến tự nhiên; tiêu chuẩn phân biệt các thời đại kinh tế.']
     ],
     links:['Câu 11: cùng có phần khái niệm và kết cấu LLSX; Câu 11 hỏi yếu tố quyết định nhất là người lao động, còn Câu 12 hỏi công cụ lao động là yếu tố động nhất, cách mạng nhất. Hai câu liên quan nhưng không phải câu con của nhau.']
-  },
+  },,
+  {
+    id:13,chapterId:'ch3',partId:'ch3-main',marks:4,
+    title:'Tại sao khoa học là lực lượng sản xuất (LLSX) trực tiếp của xã hội ngày nay? Cho ví dụ.',
+    short:'Khoa học là LLSX trực tiếp',
+    structure:['Khái niệm LLSX và hai mặt của LLSX (2,0đ)','Kết cấu LLSX','Bốn lý do khoa học trở thành LLSX trực tiếp (2,0đ)','Ví dụ minh họa'],
+    sections:[
+      {title:'I. Khái niệm và hai mặt của LLSX',marks:'2,0 điểm',points:[
+        'Lực lượng sản xuất là sự kết hợp giữa người lao động với tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn làm biến đổi các đối tượng vật chất của giới tự nhiên theo nhu cầu nhất định của con người và xã hội.',
+        'Mặt kinh tế – xã hội: người lao động, tức con người có tri thức, kinh nghiệm, kỹ năng lao động và năng lực sáng tạo trong quá trình sản xuất.',
+        'Mặt kinh tế – kỹ thuật: tư liệu sản xuất, là điều kiện vật chất cần thiết để tổ chức sản xuất; gồm đối tượng lao động và tư liệu lao động.'
+      ],keywords:['LLSX = Người lao động + Tư liệu sản xuất','Kinh tế – xã hội: người lao động','Kinh tế – kỹ thuật: tư liệu sản xuất']},
+      {title:'II. Kết cấu của LLSX',points:[
+        'Người lao động: chủ thể có thể lực và trí lực, trực tiếp tham gia quá trình sản xuất.',
+        'Tư liệu sản xuất gồm đối tượng lao động và tư liệu lao động.',
+        'Đối tượng lao động: bộ phận của giới tự nhiên mà lao động tác động vào; gồm loại có sẵn trong tự nhiên và loại đã qua chế biến.',
+        'Tư liệu lao động: vật hoặc hệ thống vật mà con người đặt giữa mình với đối tượng lao động; gồm công cụ lao động và phương tiện lao động.',
+        'Công cụ lao động là bộ phận động nhất, cách mạng nhất của tư liệu lao động.'
+      ],keywords:['Người lao động','Tư liệu sản xuất = Đối tượng lao động + Tư liệu lao động','Tư liệu lao động = Công cụ + Phương tiện','Công cụ lao động: động nhất, cách mạng nhất']},
+      {title:'III. Vì sao khoa học trở thành LLSX trực tiếp?',marks:'2,0 điểm',points:[
+        'Thứ nhất, khoa học trực tiếp sản xuất ra những hàng hóa đặc biệt như phát minh, sáng chế, quy trình công nghệ; hoạt động nghiên cứu khoa học ngày càng trở thành một ngành sản xuất được đầu tư lớn.',
+        'Thứ hai, khoa học thâm nhập sâu vào mọi thành tố của LLSX, trở thành mắt khâu bên trong quá trình sản xuất; góp phần hợp lý hóa tổ chức và quản lý, làm biến đổi quá trình sản xuất và nâng cao năng suất lao động.',
+        'Thứ ba, các phát minh khoa học làm xuất hiện ngành sản xuất, máy móc, thiết bị, công nghệ, nguyên vật liệu và nguồn năng lượng mới.',
+        'Thứ tư, tri thức khoa học phát triển trí lực của người lao động, nâng cao năng lực, kỹ năng và tri thức quản lý.'
+      ],keywords:['1. Sản xuất tri thức: phát minh – sáng chế – quy trình công nghệ','2. Thâm nhập mọi thành tố LLSX: tổ chức, quản lý, năng suất','3. Tạo ngành, máy móc, công nghệ, vật liệu, năng lượng mới','4. Phát triển trí lực, kỹ năng, năng lực quản lý của người lao động']},
+      {title:'IV. Ví dụ minh họa',points:[
+        'Trí tuệ nhân tạo (AI): thành tựu khoa học và công nghệ được ứng dụng vào thiết kế, kiểm tra chất lượng, dự báo bảo trì và tối ưu quy trình sản xuất; tri thức khoa học được chuyển thành công cụ và quy trình trực tiếp tạo ra sản phẩm, nâng cao năng suất.',
+        'Có thể thay bằng công nghệ nano hoặc máy tính sinh học: tri thức khoa học tạo ra vật liệu, thiết bị và phương pháp sản xuất mới.'
+      ],keywords:['AI trong sản xuất: thiết kế – kiểm tra – dự báo – tối ưu','Hoặc: công nghệ nano / máy tính sinh học']}
+    ],
+    recall:[
+      ['Khái niệm LLSX và hai mặt của nó?','LLSX là sự kết hợp giữa người lao động và tư liệu sản xuất. Mặt kinh tế – xã hội: người lao động; mặt kinh tế – kỹ thuật: tư liệu sản xuất.'],
+      ['Kết cấu LLSX gồm những gì?','Người lao động và tư liệu sản xuất; tư liệu sản xuất gồm đối tượng lao động và tư liệu lao động; tư liệu lao động gồm công cụ và phương tiện lao động.'],
+      ['Bốn lý do khoa học trở thành LLSX trực tiếp?','(1) Trực tiếp tạo ra phát minh, sáng chế, quy trình công nghệ. (2) Thâm nhập vào mọi thành tố sản xuất, hợp lý hóa tổ chức và quản lý, tăng năng suất. (3) Tạo ra ngành, máy móc, công nghệ, vật liệu và năng lượng mới. (4) Phát triển trí lực, kỹ năng và tri thức quản lý của người lao động.'],
+      ['Khoa học trực tiếp tạo ra những “hàng hóa đặc biệt” nào?','Phát minh, sáng chế và quy trình công nghệ; hoạt động nghiên cứu ngày càng trở thành ngành sản xuất được đầu tư.'],
+      ['Khoa học tác động vào quá trình sản xuất như thế nào?','Thâm nhập vào các thành tố của LLSX, trở thành mắt khâu bên trong; hợp lý hóa tổ chức, quản lý và nâng cao năng suất.'],
+      ['Khoa học làm xuất hiện những gì mới?','Ngành sản xuất, máy móc, thiết bị, công nghệ, nguyên vật liệu và nguồn năng lượng mới.'],
+      ['Tri thức khoa học tác động đến người lao động ra sao?','Phát triển trí lực, năng lực, kỹ năng lao động và tri thức quản lý.'],
+      ['Nêu một ví dụ khoa học là LLSX trực tiếp.','AI được ứng dụng để thiết kế, kiểm tra chất lượng, dự báo bảo trì và tối ưu quy trình sản xuất, biến tri thức khoa học thành công cụ trực tiếp nâng cao năng suất.']
+    ],
+    links:['Câu 11 và 12: cùng sử dụng phần khái niệm, hai mặt và kết cấu LLSX; Câu 13 tập trung vào vai trò trực tiếp của khoa học trong sản xuất. Ba câu liên quan về nền tảng nhưng không phải câu con của nhau.']
+  }
 ];
