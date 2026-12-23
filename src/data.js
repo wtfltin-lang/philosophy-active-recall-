@@ -5,6 +5,7 @@ export const chapters = [
     {id:'ch2-p2',title:'Phần 2',questionIds:[6,7,8]},
     {id:'ch2-p3',title:'Phần 3',questionIds:[9,10]}
   ]}
+  ,{id:'ch3',title:'Chương 3',parts:[{id:'ch3-main',title:'Nội dung chương 3',questionIds:[11]}]}
 ];
 
 export const questions = [
@@ -389,5 +390,41 @@ export const questions = [
       ['Ví dụ nước minh họa hai giai đoạn thế nào?','Thấy nước trong suốt, không màu, ở thể lỏng bằng giác quan là cảm tính; phân tích và biết thành phần phân tử H₂O là lý tính.']
     ],
     links:['Câu 9: cùng trình bày nhận thức cảm tính và lý tính; Câu 9 mở rộng sang con đường nhận thức quay trở về thực tiễn, còn Câu 10 tập trung phân tích mối quan hệ giữa hai giai đoạn.']
+  },
+  {
+    id:11,chapterId:'ch3',partId:'ch3-main',marks:4,
+    title:'Trong kết cấu của lực lượng sản xuất (LLSX), yếu tố nào giữ vai trò quyết định nhất? Tại sao?',
+    short:'Vai trò quyết định của người lao động trong LLSX',
+    structure:['Khái niệm LLSX và hai mặt của LLSX','Kết cấu LLSX: người lao động và tư liệu sản xuất','Ba lý do người lao động giữ vai trò quyết định nhất'],
+    sections:[
+      {title:'I. Khái niệm và hai mặt của LLSX',marks:'2,0 điểm',points:[
+        'Lực lượng sản xuất là sự kết hợp giữa người lao động với tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn làm biến đổi các đối tượng vật chất của giới tự nhiên theo nhu cầu nhất định của con người và xã hội.',
+        'Mặt kinh tế – xã hội: người lao động, tức con người có tri thức, kinh nghiệm, kỹ năng lao động và năng lực sáng tạo trong quá trình sản xuất.',
+        'Mặt kinh tế – kỹ thuật: tư liệu sản xuất, là điều kiện vật chất cần thiết để tổ chức sản xuất; gồm đối tượng lao động và tư liệu lao động.'
+      ],keywords:['LLSX = Người lao động + Tư liệu sản xuất','Kinh tế – xã hội: người lao động','Kinh tế – kỹ thuật: tư liệu sản xuất']},
+      {title:'II. Kết cấu của LLSX',points:[
+        'Người lao động: chủ thể có thể lực và trí lực, trực tiếp tham gia quá trình sản xuất.',
+        'Tư liệu sản xuất gồm hai bộ phận: đối tượng lao động và tư liệu lao động.',
+        'Đối tượng lao động: những bộ phận của giới tự nhiên mà lao động tác động vào; gồm loại có sẵn trong tự nhiên (khoáng sản, rừng...) và loại đã qua chế biến (nguyên vật liệu...).',
+        'Tư liệu lao động: vật hoặc hệ thống vật mà con người đặt giữa mình với đối tượng lao động.',
+        'Công cụ lao động: bộ phận động nhất, cách mạng nhất của tư liệu lao động; được ví như hệ thống xương cốt và bắp thịt của sản xuất.',
+        'Phương tiện lao động: những điều kiện, vật thể hỗ trợ quá trình lao động như nhà xưởng, kho tàng, phương tiện giao thông, đường sá; được ví như hệ thống mạch máu của sản xuất.'
+      ],keywords:['Người lao động','Tư liệu sản xuất = Đối tượng lao động + Tư liệu lao động','Tư liệu lao động = Công cụ + Phương tiện','Công cụ: động nhất, cách mạng nhất']},
+      {title:'III. Vì sao người lao động giữ vai trò quyết định nhất?',marks:'2,0 điểm',points:[
+        'Thứ nhất, người lao động là lực lượng cơ bản sáng tạo ra công cụ lao động và trực tiếp sử dụng công cụ để tác động vào tự nhiên, tạo ra của cải vật chất. Giá trị và hiệu quả thực tế của công cụ phụ thuộc vào trình độ, kinh nghiệm và sự sáng tạo của người lao động.',
+        'Thứ hai, người lao động là chủ thể của quá trình sản xuất, quyết định mục đích, nhiệm vụ, quy mô, trình độ, năng suất và hiệu quả của quá trình sản xuất.',
+        'Thứ ba, thông qua lao động sản xuất, trình độ và kỹ năng lao động ngày càng phát triển, đặc biệt là hàm lượng trí tuệ ngày càng tăng; vì vậy con người ngày càng giữ vai trò quyết định trong LLSX.'
+      ],keywords:['1. Sáng tạo + trực tiếp sử dụng công cụ','2. Chủ thể: quyết định mục đích, nhiệm vụ, quy mô, trình độ, năng suất, hiệu quả','3. Trình độ + kỹ năng + hàm lượng trí tuệ ngày càng tăng']}
+    ],
+    recall:[
+      ['Lực lượng sản xuất là gì?','Sự kết hợp giữa người lao động với tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn biến đổi giới tự nhiên theo nhu cầu con người và xã hội.'],
+      ['Hai mặt của LLSX là gì?','Mặt kinh tế – xã hội: người lao động. Mặt kinh tế – kỹ thuật: tư liệu sản xuất.'],
+      ['Kết cấu LLSX gồm những yếu tố nào?','Người lao động và tư liệu sản xuất; tư liệu sản xuất gồm đối tượng lao động và tư liệu lao động.'],
+      ['Đối tượng lao động là gì?','Bộ phận của giới tự nhiên mà lao động tác động vào; gồm loại có sẵn trong tự nhiên và loại đã qua chế biến.'],
+      ['Tư liệu lao động gồm những gì?','Công cụ lao động và phương tiện lao động. Công cụ là bộ phận động nhất, cách mạng nhất.'],
+      ['Yếu tố nào quyết định nhất trong kết cấu LLSX?','Người lao động.'],
+      ['Ba lý do người lao động giữ vai trò quyết định nhất?','(1) Sáng tạo và trực tiếp sử dụng công cụ; hiệu quả công cụ phụ thuộc trình độ, kinh nghiệm, sáng tạo. (2) Là chủ thể quyết định mục đích, nhiệm vụ, quy mô, trình độ, năng suất, hiệu quả sản xuất. (3) Trình độ, kỹ năng và hàm lượng trí tuệ của người lao động ngày càng tăng.']
+    ],
+    links:['Câu 4: phần ý nghĩa định nghĩa vật chất của Lênin có nhắc đến lực lượng sản xuất trong cơ sở lý luận của chủ nghĩa duy vật lịch sử.']
   },
 ];
