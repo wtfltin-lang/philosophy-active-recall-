@@ -5,7 +5,7 @@ export const chapters = [
     {id:'ch2-p2',title:'Phần 2',questionIds:[6,7,8]},
     {id:'ch2-p3',title:'Phần 3',questionIds:[9,10]}
   ]}
-  ,{id:'ch3',title:'Chương 3',parts:[{id:'ch3-main',title:'Nội dung chương 3',questionIds:[11,12,13]}]}
+  ,{id:'ch3',title:'Chương 3',parts:[{id:'ch3-main',title:'Nội dung chương 3',questionIds:[11,12,13,14]}]}
 ];
 
 export const questions = [
@@ -502,5 +502,52 @@ export const questions = [
       ['Nêu một ví dụ khoa học là LLSX trực tiếp.','AI được ứng dụng để thiết kế, kiểm tra chất lượng, dự báo bảo trì và tối ưu quy trình sản xuất, biến tri thức khoa học thành công cụ trực tiếp nâng cao năng suất.']
     ],
     links:['Câu 11 và 12: cùng sử dụng phần khái niệm, hai mặt và kết cấu LLSX; Câu 13 tập trung vào vai trò trực tiếp của khoa học trong sản xuất. Ba câu liên quan về nền tảng nhưng không phải câu con của nhau.']
+  }
+  {
+    id:14,chapterId:'ch3',partId:'ch3-main',marks:6,
+    title:'Phân tích nội dung quy luật về sự phù hợp của quan hệ sản xuất với trình độ phát triển của lực lượng sản xuất. Đảng Cộng sản Việt Nam đã vận dụng quy luật này như thế nào trong thời kỳ đổi mới?',
+    short:'Quy luật QHSX phù hợp với trình độ phát triển của LLSX',
+    structure:['Khái niệm và kết cấu LLSX (2,0đ)','Khái niệm và kết cấu QHSX','Trình độ phát triển của LLSX','LLSX quyết định QHSX (1,5đ)','QHSX tác động trở lại LLSX (1,5đ)','Đảng vận dụng trong thời kỳ đổi mới (1,0đ)'],
+    sections:[
+      {title:'I. Các khái niệm cơ bản',marks:'2,0 điểm',points:[
+        'Lực lượng sản xuất (LLSX) là sự kết hợp giữa người lao động với tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn làm biến đổi các đối tượng vật chất của giới tự nhiên theo nhu cầu nhất định của con người và xã hội.',
+        'LLSX có hai mặt: kinh tế – xã hội là người lao động, với tri thức, kinh nghiệm, kỹ năng và năng lực sáng tạo; kinh tế – kỹ thuật là tư liệu sản xuất.',
+        'Kết cấu LLSX: người lao động + tư liệu sản xuất. Tư liệu sản xuất gồm đối tượng lao động (có sẵn trong tự nhiên hoặc đã qua chế biến) và tư liệu lao động; tư liệu lao động gồm công cụ lao động và phương tiện lao động.',
+        'Quan hệ sản xuất (QHSX) là tổng hợp các quan hệ kinh tế – vật chất giữa người với người trong quá trình sản xuất vật chất.',
+        'QHSX gồm ba mặt hữu cơ: quan hệ sở hữu đối với tư liệu sản xuất; quan hệ trong tổ chức, quản lý quá trình sản xuất; quan hệ phân phối sản phẩm lao động. Trong đó, quan hệ sở hữu giữ vai trò quyết định nhất.',
+        'Trình độ phát triển của LLSX phản ánh khả năng con người chinh phục giới tự nhiên; thể hiện ở trình độ công cụ lao động, tri thức – kỹ năng – kinh nghiệm của người lao động, phân công lao động xã hội, ứng dụng khoa học – công nghệ, tổ chức và quy mô sản xuất.'
+      ],keywords:['LLSX = Người lao động + Tư liệu sản xuất','LLSX: kinh tế – xã hội / kinh tế – kỹ thuật','Tư liệu sản xuất = Đối tượng lao động + Tư liệu lao động','QHSX = quan hệ kinh tế – vật chất giữa người với người','3 mặt QHSX: sở hữu / tổ chức – quản lý / phân phối','Sở hữu tư liệu sản xuất: quyết định nhất','Trình độ LLSX: công cụ / người lao động / phân công / khoa học – công nghệ / tổ chức – quy mô']},
+      {title:'II. Nội dung quy luật QHSX phù hợp với trình độ phát triển của LLSX',marks:'3,0 điểm',points:[
+        'LLSX và QHSX là hai mặt thống nhất của phương thức sản xuất; chúng tác động qua lại, trong đó LLSX giữ vai trò quyết định, còn QHSX tác động trở lại LLSX.',
+        '1. LLSX quyết định QHSX: LLSX là nội dung vật chất, năng động và thường xuyên phát triển; QHSX là hình thức xã hội, có tính ổn định tương đối.',
+        'Khi LLSX phát triển, QHSX cũ từ chỗ phù hợp, thúc đẩy sản xuất sẽ dần trở nên không phù hợp, trở thành xiềng xích kìm hãm LLSX. Mâu thuẫn đó đòi hỏi QHSX phải được cải biến, thay thế bằng QHSX mới phù hợp hơn.',
+        'LLSX quyết định sự hình thành, biến đổi và nội dung của QHSX; sự thay đổi của QHSX phải xuất phát từ yêu cầu và trình độ phát triển thực tế của LLSX.',
+        '2. QHSX tác động trở lại LLSX: do có tính độc lập tương đối, QHSX tác động thông qua mức độ phù hợp hoặc không phù hợp với LLSX.',
+        'Khi phù hợp: QHSX tạo động lực, thúc đẩy các yếu tố LLSX phát triển; xác định mục đích, xu hướng sản xuất và khuyến khích người lao động.',
+        'Khi không phù hợp, dù lạc hậu hay vượt trước một cách giả tạo: QHSX có thể kìm hãm LLSX, triệt tiêu động lực, gây trở ngại cho sản xuất. Mâu thuẫn cần được nhận thức và giải quyết để xác lập sự phù hợp mới ở trình độ cao hơn.'
+      ],keywords:['LLSX = nội dung, năng động','QHSX = hình thức xã hội, ổn định tương đối','LLSX phát triển → QHSX cũ không phù hợp → kìm hãm','LLSX quyết định sự hình thành và biến đổi QHSX','QHSX phù hợp → thúc đẩy LLSX','QHSX không phù hợp (lạc hậu / vượt trước giả tạo) → kìm hãm LLSX']},
+      {title:'III. Đảng Cộng sản Việt Nam vận dụng trong thời kỳ đổi mới',marks:'1,0 điểm',points:[
+        'Từ Đại hội VI (1986), Đảng đổi mới tư duy, khắc phục cơ chế tập trung quan liêu, bao cấp và những quan niệm duy ý chí về QHSX; từng bước xác lập nền kinh tế thị trường định hướng xã hội chủ nghĩa.',
+        '1. Phát triển LLSX: đẩy mạnh công nghiệp hóa, hiện đại hóa gắn với kinh tế tri thức; ứng dụng và chuyển giao khoa học – công nghệ; phát triển nguồn nhân lực, nhất là nhân lực chất lượng cao.',
+        '2. Đổi mới QHSX: về sở hữu, phát triển nhiều hình thức sở hữu và nhiều thành phần kinh tế; về tổ chức – quản lý, đổi mới cơ chế quản lý, vận hành theo cơ chế thị trường có sự quản lý của Nhà nước; về phân phối, đa dạng hình thức, lấy phân phối theo kết quả lao động và hiệu quả kinh tế làm chủ yếu, kết hợp các hình thức khác và an sinh xã hội.',
+        'Khái quát: điều chỉnh QHSX phù hợp với trình độ LLSX thực tế, đồng thời tạo điều kiện để LLSX phát triển.'
+      ],keywords:['Đại hội VI – 1986: đổi mới tư duy','Khắc phục tập trung quan liêu, bao cấp và duy ý chí','Phát triển LLSX: công nghiệp hóa – hiện đại hóa / khoa học – công nghệ / nhân lực','Đổi mới QHSX: sở hữu / tổ chức – quản lý / phân phối','Kinh tế thị trường định hướng XHCN','QHSX phù hợp thực tế, thúc đẩy LLSX']}
+    ],
+    recall:[
+      ['LLSX là gì? Gồm hai mặt nào?','LLSX là sự kết hợp giữa người lao động và tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn biến đổi tự nhiên. Hai mặt: kinh tế – xã hội (người lao động) và kinh tế – kỹ thuật (tư liệu sản xuất).'],
+      ['Kết cấu của LLSX gồm những gì?','Người lao động và tư liệu sản xuất; tư liệu sản xuất gồm đối tượng lao động và tư liệu lao động; tư liệu lao động gồm công cụ và phương tiện lao động.'],
+      ['QHSX là gì?','Là tổng hợp các quan hệ kinh tế – vật chất giữa người với người trong quá trình sản xuất vật chất.'],
+      ['Ba mặt của QHSX là gì? Mặt nào quyết định nhất?','Quan hệ sở hữu tư liệu sản xuất; quan hệ tổ chức và quản lý sản xuất; quan hệ phân phối sản phẩm. Quan hệ sở hữu giữ vai trò quyết định nhất.'],
+      ['Trình độ phát triển của LLSX thể hiện ở những mặt nào?','Trình độ công cụ lao động; tri thức, kỹ năng, kinh nghiệm và trí lực người lao động; phân công lao động xã hội; ứng dụng khoa học – công nghệ; tổ chức và quy mô sản xuất.'],
+      ['LLSX và QHSX có quan hệ thế nào trong phương thức sản xuất?','Là hai mặt thống nhất, tác động qua lại; LLSX quyết định QHSX, QHSX tác động trở lại LLSX.'],
+      ['Vì sao nói LLSX quyết định QHSX?','LLSX là nội dung vật chất, năng động; QHSX là hình thức xã hội, ổn định tương đối. LLSX phát triển làm QHSX cũ trở nên không phù hợp và đòi hỏi QHSX mới.'],
+      ['Khi nào QHSX trở thành xiềng xích kìm hãm LLSX?','Khi LLSX đã phát triển nhưng QHSX không còn phù hợp; QHSX cũ từ chỗ thúc đẩy chuyển thành lực cản.'],
+      ['QHSX tác động trở lại LLSX theo hai chiều nào?','Phù hợp thì thúc đẩy LLSX; không phù hợp, dù lạc hậu hay vượt trước giả tạo, thì kìm hãm LLSX và triệt tiêu động lực sản xuất.'],
+      ['Đảng bắt đầu công cuộc đổi mới vào mốc nào và đổi mới tư duy gì?','Đại hội VI năm 1986; khắc phục cơ chế tập trung quan liêu, bao cấp và quan niệm duy ý chí, từng bước phát triển kinh tế thị trường định hướng XHCN.'],
+      ['Đảng phát triển LLSX trong thời kỳ đổi mới bằng những hướng nào?','Công nghiệp hóa, hiện đại hóa gắn với kinh tế tri thức; ứng dụng khoa học – công nghệ; phát triển nguồn nhân lực chất lượng cao.'],
+      ['Đảng đổi mới QHSX trên ba mặt nào?','Sở hữu: nhiều hình thức sở hữu, nhiều thành phần kinh tế. Tổ chức – quản lý: đổi mới cơ chế quản lý, vận hành theo cơ chế thị trường có quản lý của Nhà nước. Phân phối: đa dạng hình thức, lấy theo lao động và hiệu quả kinh tế làm chủ yếu, kết hợp các hình thức khác và an sinh xã hội.'],
+      ['Tóm tắt nguyên tắc vận dụng quy luật trong đổi mới?','Điều chỉnh QHSX phù hợp với trình độ phát triển thực tế của LLSX, đồng thời tạo điều kiện thúc đẩy LLSX phát triển.']
+    ],
+    links:['Câu 11, 12 và 13: cùng sử dụng nền tảng khái niệm và kết cấu LLSX. Câu 14 mở rộng sang quan hệ giữa LLSX và QHSX, cùng sự vận dụng trong thời kỳ đổi mới; là câu độc lập, không phải câu con của các câu trước.']
   }
 ];
