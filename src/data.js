@@ -461,7 +461,7 @@ export const questions = [
       ['Ba vai trò lịch sử của công cụ lao động được nêu trong đáp án?','Là nguyên nhân sâu xa của biến đổi kinh tế – xã hội; thước đo trình độ cải biến tự nhiên; tiêu chuẩn phân biệt các thời đại kinh tế.']
     ],
     links:['Câu 11: cùng có phần khái niệm và kết cấu LLSX; Câu 11 hỏi yếu tố quyết định nhất là người lao động, còn Câu 12 hỏi công cụ lao động là yếu tố động nhất, cách mạng nhất. Hai câu liên quan nhưng không phải câu con của nhau.']
-  },,
+  },
   {
     id:13,chapterId:'ch3',partId:'ch3-main',marks:4,
     title:'Tại sao khoa học là lực lượng sản xuất (LLSX) trực tiếp của xã hội ngày nay? Cho ví dụ.',
