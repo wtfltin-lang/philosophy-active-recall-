@@ -5,7 +5,7 @@ export const chapters = [
     {id:'ch2-p2',title:'Phần 2',questionIds:[6,7,8]},
     {id:'ch2-p3',title:'Phần 3',questionIds:[9,10]}
   ]}
-  ,{id:'ch3',title:'Chương 3',parts:[{id:'ch3-main',title:'Nội dung chương 3',questionIds:[11,12,13,14]}]}
+  ,{id:'ch3',title:'Chương 3',parts:[{id:'ch3-main',title:'Nội dung chương 3',questionIds:[11,12,13,14,15]}]}
 ];
 
 export const questions = [
@@ -549,5 +549,58 @@ export const questions = [
       ['Tóm tắt nguyên tắc vận dụng quy luật trong đổi mới?','Điều chỉnh QHSX phù hợp với trình độ phát triển thực tế của LLSX, đồng thời tạo điều kiện thúc đẩy LLSX phát triển.']
     ],
     links:['Câu 11, 12 và 13: cùng sử dụng nền tảng khái niệm và kết cấu LLSX. Câu 14 mở rộng sang quan hệ giữa LLSX và QHSX, cùng sự vận dụng trong thời kỳ đổi mới; là câu độc lập, không phải câu con của các câu trước.']
+  }
+  ,
+  {
+    id:15,chapterId:'ch3',partId:'ch3-main',marks:6,
+    title:'Phân tích mối quan hệ biện chứng giữa tồn tại xã hội và ý thức xã hội. Đảng Cộng sản Việt Nam đã vận dụng mối quan hệ này như thế nào trong thời kỳ đổi mới?',
+    short:'Tồn tại xã hội và ý thức xã hội',
+    structure:['Khái niệm tồn tại xã hội và các yếu tố (0,75đ)','Khái niệm và kết cấu ý thức xã hội (0,75đ)','Tồn tại xã hội quyết định ý thức xã hội (1,0đ)','Tính độc lập tương đối của ý thức xã hội (3,0đ)','Đảng vận dụng trong thời kỳ đổi mới (0,5đ)'],
+    sections:[
+      {title:'I. Khái niệm tồn tại xã hội và ý thức xã hội',marks:'1,5 điểm',points:[
+        'Tồn tại xã hội là toàn bộ sinh hoạt vật chất và những điều kiện sinh hoạt vật chất của xã hội.',
+        'Các yếu tố cơ bản: phương thức sản xuất vật chất (gồm LLSX và QHSX), điều kiện tự nhiên và hoàn cảnh địa lý, dân số và mật độ dân số. Trong đó, phương thức sản xuất vật chất là yếu tố cơ bản nhất, giữ vai trò quyết định.',
+        'Ý thức xã hội là phương diện sinh hoạt tinh thần của đời sống xã hội, gồm quan điểm, tư tưởng, tình cảm, tâm trạng, truyền thống... của cộng đồng; nảy sinh từ và phản ánh tồn tại xã hội trong những giai đoạn lịch sử nhất định.',
+        'Kết cấu ý thức xã hội theo trình độ phản ánh: ý thức xã hội thông thường và ý thức lý luận.',
+        'Theo tính tự giác, tự phát: tâm lý xã hội (tình cảm, tâm trạng, thói quen nảy sinh tự phát) và hệ tư tưởng (hệ thống quan điểm được khái quát thành lý luận).',
+        'Theo lĩnh vực phản ánh, có các hình thái: ý thức chính trị, pháp quyền, đạo đức, tôn giáo, nghệ thuật, khoa học và triết học.'
+      ],keywords:['Tồn tại xã hội = sinh hoạt vật chất + điều kiện vật chất','Yếu tố: phương thức sản xuất / tự nhiên – địa lý / dân số','Phương thức sản xuất: cơ bản nhất, quyết định','Ý thức xã hội = đời sống tinh thần, nảy sinh từ và phản ánh tồn tại xã hội','Trình độ: thông thường / lý luận','Tự giác – tự phát: tâm lý xã hội / hệ tư tưởng','Hình thái: chính trị / pháp quyền / đạo đức / tôn giáo / nghệ thuật / khoa học / triết học']},
+      {title:'II. Mối quan hệ biện chứng giữa tồn tại xã hội và ý thức xã hội',marks:'4,0 điểm',points:[
+        'Tồn tại xã hội quyết định ý thức xã hội, đồng thời ý thức xã hội có tính độc lập tương đối và tác động trở lại tồn tại xã hội.',
+        '1. Tồn tại xã hội quyết định ý thức xã hội (3 ý):',
+        'Thứ nhất, tồn tại xã hội là nguồn gốc và cơ sở hình thành, phát triển của ý thức xã hội; ý thức xã hội nảy sinh từ và phụ thuộc vào tồn tại xã hội.',
+        'Thứ hai, tồn tại xã hội là cái được phản ánh, ý thức xã hội là cái phản ánh; nội dung và hình thức của ý thức xã hội do tồn tại xã hội quy định trong từng giai đoạn lịch sử.',
+        'Thứ ba, khi tồn tại xã hội thay đổi, đặc biệt là phương thức sản xuất vật chất, thì sớm hay muộn ý thức xã hội cũng thay đổi theo.',
+        '2. Tính độc lập tương đối của ý thức xã hội (5 ý):',
+        'Thứ nhất, ý thức xã hội thường lạc hậu hơn tồn tại xã hội: do tồn tại xã hội biến đổi nhanh; do sức mạnh của thói quen, tập quán, truyền thống bảo thủ và sự níu kéo lợi ích của các giai cấp lạc hậu.',
+        'Thứ hai, ý thức xã hội có thể vượt trước tồn tại xã hội: tư tưởng khoa học tiên tiến và lý luận cách mạng có thể dự báo tương lai, đi trước và chỉ đạo hoạt động thực tiễn trong những điều kiện nhất định.',
+        'Thứ ba, ý thức xã hội có tính kế thừa: đời sống tinh thần thời đại sau tiếp thu những tiền đề tư tưởng, văn hóa của các giai đoạn trước.',
+        'Thứ tư, các hình thái ý thức xã hội tác động qua lại: chính trị, pháp quyền, đạo đức, tôn giáo, nghệ thuật, khoa học, triết học phản ánh các mặt khác nhau của tồn tại xã hội nhưng cũng xâm nhập, thúc đẩy hoặc kìm hãm lẫn nhau.',
+        'Thứ năm, ý thức xã hội tác động trở lại tồn tại xã hội: tư tưởng tiến bộ, phản ánh đúng đắn có thể thúc đẩy xã hội; tư tưởng lạc hậu, sai lệch có thể cản trở sự phát triển.'
+      ],keywords:['Tồn tại xã hội quyết định; ý thức xã hội độc lập tương đối, tác động trở lại','Quyết định: nguồn gốc – cơ sở / nội dung phản ánh / biến đổi sớm muộn','Độc lập tương đối: lạc hậu / vượt trước / kế thừa / tác động qua lại giữa các hình thái / tác động trở lại','Tiến bộ → thúc đẩy; lạc hậu, sai lệch → cản trở']},
+      {title:'III. Đảng Cộng sản Việt Nam vận dụng trong thời kỳ đổi mới',marks:'0,5 điểm',points:[
+        'Đảng kết hợp đổi mới, cải tạo tồn tại xã hội với xây dựng đời sống tinh thần xã hội.',
+        'Về tồn tại xã hội: xác định phát triển kinh tế là trung tâm; đẩy mạnh công nghiệp hóa, hiện đại hóa, đổi mới phương thức sản xuất và nâng cao đời sống vật chất của nhân dân.',
+        'Về ý thức xã hội: phát triển giáo dục – đào tạo, khoa học – công nghệ, văn hóa; nâng cao trí tuệ và đạo đức; hoàn thiện hệ thống pháp quyền; khơi dậy lòng yêu nước, ý chí tự cường và phát huy nhân tố con người.',
+        'Khái quát: vừa xây dựng cơ sở vật chất của xã hội, vừa phát huy vai trò tích cực của đời sống tinh thần đối với sự phát triển.'
+      ],keywords:['Đổi mới toàn diện: vật chất + tinh thần','Tồn tại xã hội: kinh tế là trung tâm / công nghiệp hóa – hiện đại hóa / nâng cao đời sống','Ý thức xã hội: giáo dục / khoa học – công nghệ / văn hóa / pháp quyền / yêu nước / nhân tố con người']}
+    ],
+    recall:[
+      ['Tồn tại xã hội là gì?','Là toàn bộ sinh hoạt vật chất và những điều kiện sinh hoạt vật chất của xã hội.'],
+      ['Ba nhóm yếu tố cơ bản của tồn tại xã hội?','Phương thức sản xuất vật chất; điều kiện tự nhiên và hoàn cảnh địa lý; dân số và mật độ dân số. Phương thức sản xuất vật chất là yếu tố cơ bản nhất, giữ vai trò quyết định.'],
+      ['Ý thức xã hội là gì?','Là phương diện sinh hoạt tinh thần của đời sống xã hội, gồm quan điểm, tư tưởng, tình cảm, tâm trạng, truyền thống... của cộng đồng; nảy sinh từ và phản ánh tồn tại xã hội.'],
+      ['Kết cấu ý thức xã hội theo trình độ phản ánh?','Ý thức xã hội thông thường và ý thức lý luận.'],
+      ['Kết cấu theo tính tự giác, tự phát?','Tâm lý xã hội (tình cảm, tâm trạng, thói quen tự phát) và hệ tư tưởng (hệ thống quan điểm được khái quát thành lý luận).'],
+      ['Kể các hình thái ý thức xã hội?','Chính trị, pháp quyền, đạo đức, tôn giáo, nghệ thuật, khoa học và triết học.'],
+      ['Mối quan hệ khái quát giữa tồn tại xã hội và ý thức xã hội?','Tồn tại xã hội quyết định ý thức xã hội; ý thức xã hội có tính độc lập tương đối và tác động trở lại tồn tại xã hội.'],
+      ['Ba biểu hiện của vai trò quyết định của tồn tại xã hội?','Là nguồn gốc và cơ sở của ý thức xã hội; quy định nội dung phản ánh; khi tồn tại xã hội thay đổi thì sớm muộn ý thức xã hội cũng thay đổi.'],
+      ['Vì sao ý thức xã hội thường lạc hậu hơn tồn tại xã hội?','Do tồn tại xã hội biến đổi nhanh; do sức mạnh thói quen, tập quán, truyền thống bảo thủ và sự níu kéo lợi ích của các giai cấp lạc hậu.'],
+      ['Ý thức xã hội có thể vượt trước tồn tại xã hội như thế nào?','Tư tưởng khoa học tiên tiến và lý luận cách mạng có thể dự báo tương lai, đi trước và chỉ đạo thực tiễn trong những điều kiện nhất định.'],
+      ['Tính kế thừa của ý thức xã hội là gì?','Đời sống tinh thần thời đại sau tiếp thu những tiền đề tư tưởng và văn hóa của các giai đoạn lịch sử trước.'],
+      ['Các hình thái ý thức xã hội tác động qua lại ra sao?','Chúng phản ánh các mặt khác nhau của tồn tại xã hội nhưng xâm nhập, tác động, thúc đẩy hoặc kìm hãm lẫn nhau.'],
+      ['Ý thức xã hội tác động trở lại tồn tại xã hội theo hai hướng nào?','Ý thức tiến bộ, phản ánh đúng đắn có thể thúc đẩy; ý thức lạc hậu, sai lệch có thể cản trở sự phát triển.'],
+      ['Đảng vận dụng mối quan hệ này trong đổi mới như thế nào?','Kết hợp phát triển cơ sở vật chất, kinh tế, công nghiệp hóa – hiện đại hóa với phát triển giáo dục, khoa học – công nghệ, văn hóa, pháp quyền, đạo đức và nhân tố con người.']
+    ],
+    links:['Câu 14: cùng thuộc Chương 3 và cùng bàn về các quan hệ trong chủ nghĩa duy vật lịch sử, nhưng Câu 15 nghiên cứu quan hệ tồn tại xã hội – ý thức xã hội, không phải câu con của Câu 14.','Câu 6 và 9: có liên hệ ở vai trò của thực tiễn, đời sống vật chất và nhận thức, nhưng nội dung lý luận khác nhau.']
   }
 ];
