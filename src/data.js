@@ -5,7 +5,7 @@ export const chapters = [
     {id:'ch2-p2',title:'Phần 2',questionIds:[6,7,8]},
     {id:'ch2-p3',title:'Phần 3',questionIds:[9,10]}
   ]}
-  ,{id:'ch3',title:'Chương 3',parts:[{id:'ch3-main',title:'Nội dung chương 3',questionIds:[11,12,13,14,15,16]}]}
+  ,{id:'ch3',title:'Chương 3',parts:[{id:'ch3-main',title:'Nội dung chương 3',questionIds:[11,12,13,14,15,16,17]}]}
 ];
 
 export const questions = [
@@ -552,7 +552,7 @@ export const questions = [
   }
   ,
   {
-    id:15,chapterId:'ch3',partId:'ch3-main',includedQuestionIds:[16],marks:6,
+    id:15,chapterId:'ch3',partId:'ch3-main',includedQuestionIds:[16,17],marks:6,
     title:'Phân tích mối quan hệ biện chứng giữa tồn tại xã hội và ý thức xã hội. Đảng Cộng sản Việt Nam đã vận dụng mối quan hệ này như thế nào trong thời kỳ đổi mới?',
     short:'Tồn tại xã hội và ý thức xã hội',
     structure:['Khái niệm tồn tại xã hội và các yếu tố (0,75đ)','Khái niệm và kết cấu ý thức xã hội (0,75đ)','Tồn tại xã hội quyết định ý thức xã hội (1,0đ)','Tính độc lập tương đối của ý thức xã hội (3,0đ)','Đảng vận dụng trong thời kỳ đổi mới (0,5đ)'],
@@ -635,6 +635,48 @@ export const questions = [
       ['Công thức phân tích một ví dụ về tính lạc hậu?','Nêu điều kiện tồn tại xã hội đã thay đổi → chỉ ra quan niệm / thói quen cũ còn tồn tại → kết luận ý thức xã hội thay đổi chậm hơn.']
     ],
     links:['Câu 15: Câu 16 là câu hỏi thành phần về biểu hiện “ý thức xã hội thường lạc hậu hơn tồn tại xã hội”, vốn nằm trong phần tính độc lập tương đối của ý thức xã hội ở Câu 15. Khi ôn Câu 15, phần kiến thức Câu 16 được gộp vào; Câu 16 vẫn có thể mở riêng để luyện đúng đề thi.']
+  }
+
+
+  ,
+  {
+    id:17,chapterId:'ch3',partId:'ch3-main',parentId:15,marks:4,
+    title:'Tính vượt trước của ý thức xã hội so với tồn tại xã hội? Ý nghĩa của nó trong việc xây dựng đời sống tinh thần ở Việt Nam hiện nay?',
+    short:'Tính vượt trước của ý thức xã hội',
+    structure:['Khái niệm tồn tại xã hội, ý thức xã hội và kết cấu ý thức xã hội (1,0đ)','Biểu hiện và điều kiện của tính vượt trước (2,0đ)','Ý nghĩa trong xây dựng đời sống tinh thần ở Việt Nam hiện nay (1,0đ)'],
+    sections:[
+      {title:'I. Khái niệm và kết cấu',marks:'1,0 điểm',points:[
+        'Tồn tại xã hội: toàn bộ sinh hoạt vật chất và những điều kiện sinh hoạt vật chất của xã hội; gồm phương thức sản xuất vật chất (quyết định nhất), điều kiện tự nhiên – hoàn cảnh địa lý, dân số – mật độ dân số.',
+        'Ý thức xã hội: phương diện sinh hoạt tinh thần của đời sống xã hội, nảy sinh từ và phản ánh tồn tại xã hội trong những giai đoạn lịch sử nhất định.',
+        'Theo trình độ phản ánh: ý thức xã hội thông thường và ý thức lý luận.',
+        'Theo tính tự giác, tự phát: tâm lý xã hội và hệ tư tưởng.',
+        'Theo lĩnh vực phản ánh: ý thức chính trị, pháp quyền, đạo đức, tôn giáo, nghệ thuật, khoa học và triết học.'
+      ],keywords:['Tồn tại xã hội = sinh hoạt vật chất + điều kiện vật chất','Ý thức xã hội = đời sống tinh thần, nảy sinh từ và phản ánh tồn tại xã hội','Trình độ: thông thường / lý luận','Tự giác – tự phát: tâm lý xã hội / hệ tư tưởng','Hình thái: chính trị / pháp quyền / đạo đức / tôn giáo / nghệ thuật / khoa học / triết học']},
+      {title:'II. Tính vượt trước của ý thức xã hội',marks:'2,0 điểm',points:[
+        'Khái quát: trong những điều kiện nhất định, ý thức xã hội, đặc biệt là tư tưởng khoa học tiên tiến, có thể phản ánh và dự báo những xu hướng phát triển chưa biểu hiện đầy đủ trong tồn tại xã hội hiện tại.',
+        '1. Khả năng dự báo và chỉ đạo thực tiễn: tư tưởng khoa học, dự báo và giả thuyết khoa học có thể đi trước, dự báo tương lai; đồng thời tổ chức, định hướng và chỉ đạo hoạt động thực tiễn.',
+        'Ví dụ: học thuyết Mác – Lênin ra đời từ giữa thế kỷ XIX, khi chủ nghĩa tư bản đang phát triển mạnh, đã dự báo xu hướng vận động của chủ nghĩa tư bản và sự xuất hiện của hình thái kinh tế – xã hội cộng sản chủ nghĩa; trở thành cơ sở tư tưởng định hướng phong trào công nhân và cách mạng xã hội.',
+        '2. Điều kiện để sự vượt trước có hiệu quả: tư tưởng phải phản ánh đúng những mối liên hệ bản chất, tất yếu, khách quan của tồn tại xã hội. Nếu tách rời thực tiễn, mang tính ảo tưởng hoặc duy ý chí thì sẽ trở thành chủ quan, viển vông và cản trở phát triển.',
+        '3. Nguyên nhân: ý thức xã hội có tính độc lập tương đối và khả năng sáng tạo trong quá trình phản ánh tồn tại xã hội.'
+      ],keywords:['Tư tưởng khoa học tiên tiến → dự báo tương lai','Dự báo → tổ chức / định hướng / chỉ đạo thực tiễn','Điều kiện: phản ánh đúng bản chất – tất yếu – khách quan','Tách thực tiễn, duy ý chí → ảo tưởng, cản trở','Nguyên nhân: độc lập tương đối + tính sáng tạo']},
+      {title:'III. Ý nghĩa trong xây dựng đời sống tinh thần ở Việt Nam hiện nay',marks:'1,0 điểm',points:[
+        'Phát huy nhân tố con người, tính năng động, sáng tạo và tích cực của ý thức xã hội trong hoạt động thực tiễn.',
+        'Đảng chủ trương phát huy nguồn lực con người làm yếu tố cơ bản cho phát triển bền vững; khơi dậy lòng yêu nước, ý chí quật cường, tài trí và sức sáng tạo để xây dựng, bảo vệ Tổ quốc.',
+        'Khắc phục tư tưởng bảo thủ, trì trệ, thụ động, tiêu cực, thiếu sáng tạo.',
+        'Chủ động đi trước mở đường về tư tưởng, lý luận và khoa học để định hướng, dẫn dắt sự phát triển kinh tế – xã hội.'
+      ],keywords:['Phát huy con người + năng động sáng tạo','Nguồn lực con người → phát triển bền vững','Khơi dậy yêu nước / ý chí / tài trí / sáng tạo','Khắc phục bảo thủ / trì trệ / thụ động','Tư tưởng – lý luận – khoa học đi trước mở đường']}
+    ],
+    recall:[
+      ['Tồn tại xã hội và ý thức xã hội được hiểu thế nào?','Tồn tại xã hội là toàn bộ sinh hoạt vật chất và điều kiện sinh hoạt vật chất. Ý thức xã hội là phương diện sinh hoạt tinh thần, nảy sinh từ và phản ánh tồn tại xã hội.'],
+      ['Kết cấu ý thức xã hội theo ba căn cứ?','Theo trình độ: thông thường / lý luận. Theo tính tự giác – tự phát: tâm lý xã hội / hệ tư tưởng. Theo lĩnh vực: chính trị, pháp quyền, đạo đức, tôn giáo, nghệ thuật, khoa học, triết học.'],
+      ['Tính vượt trước của ý thức xã hội là gì?','Trong điều kiện nhất định, nhất là qua tư tưởng khoa học tiên tiến, ý thức xã hội có thể dự báo xu hướng phát triển chưa biểu hiện đầy đủ trong tồn tại xã hội hiện tại.'],
+      ['Tính vượt trước thể hiện qua khả năng nào?','Dự báo tương lai; tổ chức, định hướng và chỉ đạo hoạt động thực tiễn.'],
+      ['Điều kiện để tư tưởng vượt trước có tác dụng tích cực?','Phải phản ánh đúng những mối liên hệ bản chất, tất yếu, khách quan của tồn tại xã hội; không tách rời thực tiễn hay rơi vào duy ý chí.'],
+      ['Nguyên nhân nào tạo nên khả năng vượt trước?','Ý thức xã hội có tính độc lập tương đối và khả năng sáng tạo trong quá trình phản ánh tồn tại xã hội.'],
+      ['Ví dụ học thuyết Mác – Lênin minh họa tính vượt trước ra sao?','Ra đời giữa thế kỷ XIX khi chủ nghĩa tư bản đang phát triển, học thuyết dự báo xu hướng vận động xã hội và trở thành cơ sở tư tưởng định hướng phong trào công nhân, cách mạng xã hội.'],
+      ['Ba ý nghĩa trong xây dựng đời sống tinh thần Việt Nam hiện nay?','Phát huy nhân tố con người và sáng tạo; khơi dậy lòng yêu nước, ý chí, tài trí; khắc phục bảo thủ, trì trệ, thụ động và chủ động đi trước bằng tư tưởng, lý luận, khoa học.']
+    ],
+    links:['Câu 15: Câu 17 khai triển biểu hiện “ý thức xã hội có thể vượt trước tồn tại xã hội” trong phần tính độc lập tương đối. Khi ôn Câu 15, nội dung Câu 17 được gộp vào; Câu 17 vẫn có thể mở riêng để luyện đúng đề thi.','Câu 16: hai câu đều là câu hỏi thành phần thuộc phần tính độc lập tương đối của ý thức xã hội ở Câu 15, nhưng khai triển hai biểu hiện khác nhau: lạc hậu và vượt trước.']
   }
 
 ];
