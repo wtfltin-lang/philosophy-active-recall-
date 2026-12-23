@@ -502,7 +502,7 @@ export const questions = [
       ['Nêu một ví dụ khoa học là LLSX trực tiếp.','AI được ứng dụng để thiết kế, kiểm tra chất lượng, dự báo bảo trì và tối ưu quy trình sản xuất, biến tri thức khoa học thành công cụ trực tiếp nâng cao năng suất.']
     ],
     links:['Câu 11 và 12: cùng sử dụng phần khái niệm, hai mặt và kết cấu LLSX; Câu 13 tập trung vào vai trò trực tiếp của khoa học trong sản xuất. Ba câu liên quan về nền tảng nhưng không phải câu con của nhau.']
-  }
+  },
   {
     id:14,chapterId:'ch3',partId:'ch3-main',marks:6,
     title:'Phân tích nội dung quy luật về sự phù hợp của quan hệ sản xuất với trình độ phát triển của lực lượng sản xuất. Đảng Cộng sản Việt Nam đã vận dụng quy luật này như thế nào trong thời kỳ đổi mới?',
