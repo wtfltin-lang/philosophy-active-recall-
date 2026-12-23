@@ -5,7 +5,7 @@ export const chapters = [
     {id:'ch2-p2',title:'Phần 2',questionIds:[6,7,8]},
     {id:'ch2-p3',title:'Phần 3',questionIds:[9,10]}
   ]}
-  ,{id:'ch3',title:'Chương 3',parts:[{id:'ch3-main',title:'Nội dung chương 3',questionIds:[11,12,13,14,15]}]}
+  ,{id:'ch3',title:'Chương 3',parts:[{id:'ch3-main',title:'Nội dung chương 3',questionIds:[11,12,13,14,15,16]}]}
 ];
 
 export const questions = [
@@ -552,7 +552,7 @@ export const questions = [
   }
   ,
   {
-    id:15,chapterId:'ch3',partId:'ch3-main',marks:6,
+    id:15,chapterId:'ch3',partId:'ch3-main',includedQuestionIds:[16],marks:6,
     title:'Phân tích mối quan hệ biện chứng giữa tồn tại xã hội và ý thức xã hội. Đảng Cộng sản Việt Nam đã vận dụng mối quan hệ này như thế nào trong thời kỳ đổi mới?',
     short:'Tồn tại xã hội và ý thức xã hội',
     structure:['Khái niệm tồn tại xã hội và các yếu tố (0,75đ)','Khái niệm và kết cấu ý thức xã hội (0,75đ)','Tồn tại xã hội quyết định ý thức xã hội (1,0đ)','Tính độc lập tương đối của ý thức xã hội (3,0đ)','Đảng vận dụng trong thời kỳ đổi mới (0,5đ)'],
@@ -603,4 +603,38 @@ export const questions = [
     ],
     links:['Câu 14: cùng thuộc Chương 3 và cùng bàn về các quan hệ trong chủ nghĩa duy vật lịch sử, nhưng Câu 15 nghiên cứu quan hệ tồn tại xã hội – ý thức xã hội, không phải câu con của Câu 14.','Câu 6 và 9: có liên hệ ở vai trò của thực tiễn, đời sống vật chất và nhận thức, nhưng nội dung lý luận khác nhau.']
   }
+  ,
+  {
+    id:16,chapterId:'ch3',partId:'ch3-main',parentId:15,marks:4,
+    title:'Tại sao ý thức xã hội thường lạc hậu hơn so với tồn tại xã hội? Cho ví dụ chứng minh.',
+    short:'Vì sao ý thức xã hội thường lạc hậu?',
+    structure:['Khái niệm tồn tại xã hội và ý thức xã hội (1,0đ)','Ba nguyên nhân ý thức xã hội thường lạc hậu (1,5đ)','Ví dụ chứng minh (1,5đ)'],
+    sections:[
+      {title:'I. Khái niệm tồn tại xã hội và ý thức xã hội',marks:'1,0 điểm',points:[
+        'Tồn tại xã hội: toàn bộ sinh hoạt vật chất và những điều kiện sinh hoạt vật chất của xã hội; gồm phương thức sản xuất vật chất (quyết định nhất), điều kiện tự nhiên – hoàn cảnh địa lý, dân số – mật độ dân số.',
+        'Ý thức xã hội: phương diện sinh hoạt tinh thần của đời sống xã hội, gồm quan điểm, tư tưởng, tình cảm, tâm trạng, truyền thống... của cộng đồng; nảy sinh từ và phản ánh tồn tại xã hội.'
+      ],keywords:['Tồn tại xã hội = sinh hoạt vật chất + điều kiện vật chất','3 yếu tố: phương thức sản xuất / tự nhiên – địa lý / dân số','Ý thức xã hội = đời sống tinh thần, nảy sinh từ và phản ánh tồn tại xã hội']},
+      {title:'II. Vì sao ý thức xã hội thường lạc hậu hơn?',marks:'1,5 điểm',points:[
+        'Khái quát: xã hội cũ có thể đã mất đi lâu nhưng ý thức do xã hội ấy sản sinh vẫn tiếp tục tồn tại.',
+        '1. Tồn tại xã hội biến đổi nhanh hơn khả năng phản ánh của ý thức xã hội: thực tiễn, nhất là sự phát triển của lực lượng sản xuất và phương thức sản xuất, làm điều kiện vật chất thay đổi nhanh; ý thức là cái phản ánh nên thường thay đổi chậm hơn.',
+        '2. Sức mạnh của thói quen, tập quán, truyền thống: được hình thành và ăn sâu qua nhiều thế hệ, có tính bền vững, bảo thủ; điều kiện mới xuất hiện nhưng nếp nghĩ và tập quán cũ không mất đi ngay.',
+        '3. Gắn với lợi ích của các giai cấp, tập đoàn xã hội lạc hậu: những lực lượng này có thể níu kéo tư tưởng, tàn dư cũ để bảo vệ lợi ích riêng và chống lại lực lượng tiến bộ.'
+      ],keywords:['Tồn tại xã hội đổi nhanh → ý thức phản ánh chậm','Thói quen / tập quán / truyền thống → bền vững, bảo thủ','Lợi ích giai cấp, tập đoàn lạc hậu → níu kéo tư tưởng cũ']},
+      {title:'III. Ví dụ chứng minh',marks:'1,5 điểm',points:[
+        '1. Tư tưởng trọng nam khinh nữ: điều kiện kinh tế – xã hội và pháp luật hiện đại ngày càng khẳng định bình đẳng giới, nhưng ở một số nơi vẫn còn quan niệm phải có con trai nối dõi hoặc duy trì hủ tục cưới hỏi, ma chay tốn kém. Nếp nghĩ cũ tồn tại dai dẳng dù điều kiện xã hội đã thay đổi.',
+        '2. Tiếp nhận công nghệ mới: máy móc tự động hóa, phần mềm quản lý và AI ngày càng phổ biến trong sản xuất; tuy nhiên, một bộ phận người lao động hoặc tiểu thương vẫn quen cách làm thủ công, ngại cập nhật và thay đổi phương thức làm việc. Thói quen cũ khiến việc thích ứng với điều kiện sản xuất mới chậm hơn.'
+      ],keywords:['Trọng nam khinh nữ / tư tưởng phải có con trai / hủ tục','Công nghệ mới phát triển nhưng thói quen làm việc cũ còn dai dẳng','Ví dụ phải chỉ ra: điều kiện vật chất đã đổi, quan niệm / thói quen chưa đổi kịp']}
+    ],
+    recall:[
+      ['Tồn tại xã hội gồm những yếu tố cơ bản nào?','Phương thức sản xuất vật chất (quyết định nhất); điều kiện tự nhiên – hoàn cảnh địa lý; dân số – mật độ dân số.'],
+      ['Ý thức xã hội là gì?','Là phương diện sinh hoạt tinh thần của đời sống xã hội, gồm quan điểm, tư tưởng, tình cảm, tâm trạng, truyền thống...; nảy sinh từ và phản ánh tồn tại xã hội.'],
+      ['Khái quát tính lạc hậu tương đối của ý thức xã hội?','Tồn tại xã hội có thể đã thay đổi hoặc xã hội cũ đã mất đi, nhưng những quan niệm do nó sản sinh vẫn tiếp tục tồn tại.'],
+      ['Ba nguyên nhân khiến ý thức xã hội thường lạc hậu?','Tồn tại xã hội biến đổi nhanh hơn khả năng phản ánh; thói quen, tập quán, truyền thống có sức bền và tính bảo thủ; các giai cấp, tập đoàn lạc hậu níu kéo tư tưởng cũ vì lợi ích riêng.'],
+      ['Ví dụ về tư tưởng trọng nam khinh nữ chứng minh điều gì?','Dù điều kiện kinh tế – xã hội và pháp luật đã thay đổi theo hướng bình đẳng giới, một số quan niệm cũ như phải có con trai nối dõi vẫn tồn tại dai dẳng.'],
+      ['Ví dụ về việc tiếp nhận công nghệ mới chứng minh điều gì?','Công nghệ và phương thức sản xuất đã đổi mới nhưng thói quen làm việc cũ, tâm lý ngại thay đổi vẫn có thể tồn tại, khiến con người thích ứng chậm.'],
+      ['Công thức phân tích một ví dụ về tính lạc hậu?','Nêu điều kiện tồn tại xã hội đã thay đổi → chỉ ra quan niệm / thói quen cũ còn tồn tại → kết luận ý thức xã hội thay đổi chậm hơn.']
+    ],
+    links:['Câu 15: Câu 16 là câu hỏi thành phần về biểu hiện “ý thức xã hội thường lạc hậu hơn tồn tại xã hội”, vốn nằm trong phần tính độc lập tương đối của ý thức xã hội ở Câu 15. Khi ôn Câu 15, phần kiến thức Câu 16 được gộp vào; Câu 16 vẫn có thể mở riêng để luyện đúng đề thi.']
+  }
+
 ];
