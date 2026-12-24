@@ -1,6 +1,5 @@
 import { existsSync, readdirSync } from 'node:fs';
 import { defineConfig } from 'vite';
-import react from '@vitejs/plugin-react';
 
 export function discoverPageInputs() {
   const inputs = { archive: 'index.html' };
@@ -18,7 +17,6 @@ export function discoverPageInputs() {
 }
 
 export default defineConfig({
-  plugins: [react()],
   build: {
     rollupOptions: {
       input: discoverPageInputs()
