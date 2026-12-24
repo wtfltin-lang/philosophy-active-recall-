@@ -116,7 +116,7 @@ function App(){
 
   return <div className="app">
     <aside className="sidebar">
-      <div className="brand"><span className="brand-mark">Φ</span><div><b>PHILOSOPHY</b><small>ACTIVE RECALL SYSTEM</small></div></div>
+      <a className="brand" href="/" aria-label="Back to Knowledge Archive"><span className="brand-mark">Φ</span><div><b>KNOWLEDGE ARCHIVE</b><small>BACK TO SUBJECT INDEX</small></div></a>
       <div className="side-label">WORKSPACE</div>
       <button className={'nav-item '+(mode==='map'?'selected':'')} onClick={()=>switchMode('map')}><span>⌘</span><div><b>Knowledge Map</b><small>Sơ đồ kiến thức</small></div></button>
       <div className="side-label">TRAIN YOUR MEMORY</div>
