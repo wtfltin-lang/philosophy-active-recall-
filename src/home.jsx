@@ -1,6 +1,6 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
-import { subjects } from './subjects';
+import { subjects } from './subjects.js';
 import './home.css';
 
 function Home() {
